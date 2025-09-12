@@ -1,0 +1,2431 @@
+2025-08-08T03:07:55.031Z [INFO]: App start
+2025-08-08T03:08:33.585Z [INFO]: App start
+2025-08-08T03:08:40.257Z [INFO]: 🔐 Login attempt: no_rm=000101
+2025-08-08T03:08:40.258Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000101' LIMIT 1
+2025-08-08T03:08:40.277Z [WARN]: ❌ No RM 000101 - KTP mismatch
+2025-08-08T03:48:24.335Z [INFO]: App start
+2025-08-08T03:48:39.176Z [INFO]: 🔐 Login attempt: no_rm=000101
+2025-08-08T03:48:39.176Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000101' LIMIT 1
+2025-08-08T03:48:39.196Z [WARN]: ❌ No RM 000101 - KTP mismatch
+2025-08-08T03:48:55.781Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-08T03:48:55.782Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-08T03:48:55.788Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-08T03:53:39.156Z [INFO]: App start
+2025-08-08T03:55:51.222Z [INFO]: App start
+2025-08-08T03:57:48.690Z [INFO]: App start
+2025-08-08T03:57:52.733Z [INFO]: Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-08T03:57:52.769Z [INFO]: Berhasil mendapatkan data pasien: 000100
+2025-08-08T03:57:56.225Z [INFO]: Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-08T03:57:56.229Z [INFO]: Berhasil mendapatkan data pasien: 000100
+2025-08-08T03:58:29.620Z [INFO]: Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-08T03:58:29.624Z [INFO]: Berhasil mendapatkan data pasien: 000100
+2025-08-08T04:01:04.660Z [WARN]: Pasien 000100 mencoba akses data pasien lain: 000101
+2025-08-08T04:01:50.352Z [WARN]: Pasien 000100 mencoba akses data pasien lain: 000101
+2025-08-08T04:01:53.100Z [WARN]: Pasien 000100 mencoba akses data pasien lain: 000101
+2025-08-08T04:01:54.419Z [WARN]: Pasien 000100 mencoba akses data pasien lain: 000101
+2025-08-08T04:02:02.090Z [INFO]: App start
+2025-08-08T04:02:03.954Z [WARN]: Pasien 000100 mencoba akses data pasien lain: 000101
+2025-08-08T04:02:08.589Z [INFO]: Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-08T04:02:08.629Z [INFO]: Berhasil mendapatkan data pasien: 000100
+2025-08-08T04:02:51.104Z [INFO]: Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-08T04:02:51.108Z [INFO]: Berhasil mendapatkan data pasien: 000100
+2025-08-08T04:03:09.299Z [INFO]: Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-08T04:03:09.302Z [INFO]: Berhasil mendapatkan data pasien: 000100
+2025-08-08T04:03:14.096Z [INFO]: Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-08T04:03:14.100Z [INFO]: Berhasil mendapatkan data pasien: 000100
+2025-08-08T04:07:34.384Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-08T04:07:34.384Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-08T04:07:34.396Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-08T04:07:37.890Z [INFO]: Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-08T04:07:37.893Z [INFO]: Berhasil mendapatkan data pasien: 000100
+2025-08-08T04:11:35.114Z [INFO]: App start
+2025-08-08T04:11:39.299Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-08T04:11:39.380Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-08T04:12:00.700Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-08T04:12:00.704Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-08T04:12:42.723Z [INFO]: App start
+2025-08-08T04:12:44.995Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-08T04:12:44.996Z [INFO]: 📝 Menjalankan query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-08T04:12:45.031Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-08T04:15:49.620Z [INFO]: App start
+2025-08-08T04:15:53.140Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-08T04:15:53.140Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-08T04:15:53.175Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-08T04:29:56.808Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-08T04:29:56.809Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-08T04:29:56.815Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-08T06:45:29.828Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-08T06:45:29.828Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-08T06:45:29.845Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-08T06:49:05.302Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-08T06:49:05.302Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-08T06:49:05.307Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-08T06:49:06.550Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-08T06:49:06.550Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-08T06:49:06.553Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-08T06:49:13.943Z [INFO]: App start
+2025-08-08T06:49:15.751Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-08T06:49:15.751Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-08T06:49:15.813Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-08T06:50:51.882Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-08T06:50:51.883Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-08T06:50:51.890Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-08T06:51:49.488Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-08T06:51:49.489Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-08T06:51:49.493Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-08T07:13:18.668Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-08T07:13:18.669Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-08T07:13:18.674Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-08T07:26:29.232Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-08T07:26:29.233Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-08T07:26:29.238Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-08T07:40:13.062Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-08T07:40:13.063Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-08T07:40:13.068Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-09T00:59:25.731Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-09T00:59:25.732Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-09T00:59:25.756Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-09T01:57:59.271Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-09T01:57:59.280Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-09T01:57:59.337Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-09T02:14:06.507Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-09T02:14:06.508Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-09T02:14:06.513Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-09T02:19:09.822Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-09T02:19:09.822Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-09T02:19:09.832Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-09T02:23:57.603Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-09T02:23:57.604Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-09T02:23:57.609Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-09T02:24:02.492Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-09T02:24:02.493Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-09T02:24:02.497Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-09T02:24:03.382Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-09T02:24:03.382Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-09T02:24:03.386Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-09T02:30:30.020Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-09T02:30:30.021Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-09T02:30:30.024Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-09T02:33:35.350Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-09T02:33:35.351Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-09T02:33:35.355Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-09T02:38:16.232Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-09T02:38:16.232Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-09T02:38:16.237Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-09T02:38:21.341Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-09T02:38:21.342Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-09T02:38:21.345Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-09T02:38:22.212Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-09T02:38:22.212Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-09T02:38:22.215Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-09T02:39:33.830Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-09T02:39:33.830Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-09T02:39:33.835Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-09T02:46:45.865Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-09T02:46:45.866Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-09T02:46:45.870Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-09T03:06:02.604Z [INFO]: App start
+2025-08-09T03:13:12.537Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-09T03:13:12.538Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-09T03:13:12.565Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-09T03:35:00.128Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-09T03:35:00.129Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-09T03:35:00.133Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-09T03:39:19.870Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-09T03:39:19.871Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-09T03:39:24.312Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-09T03:39:24.313Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-09T03:39:26.545Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-09T03:39:26.546Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-09T03:39:29.111Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-09T03:39:29.111Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-09T03:39:30.209Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-09T03:39:30.209Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-09T03:40:22.248Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-09T03:40:22.249Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-09T03:40:29.309Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-09T03:40:29.309Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-09T03:47:57.549Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-09T03:47:57.550Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-09T03:47:57.574Z [WARN]: ❌ No RM 000100 - KTP mismatch
+2025-08-09T03:48:01.587Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-09T03:48:01.588Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-09T03:48:01.590Z [WARN]: ❌ No RM 000100 - KTP mismatch
+2025-08-09T03:51:43.116Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-09T03:51:43.116Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-09T03:51:43.118Z [WARN]: ❌ No RM 000100 - KTP mismatch
+2025-08-09T03:51:45.254Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-09T03:51:45.254Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-09T03:51:45.258Z [WARN]: ❌ No RM 000100 - KTP mismatch
+2025-08-09T03:51:53.952Z [INFO]: App start
+2025-08-09T03:51:57.043Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-09T03:51:57.043Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-09T03:51:57.064Z [WARN]: ❌ No RM 000100 - KTP mismatch
+2025-08-09T03:52:14.862Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-09T03:52:14.863Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-09T03:52:14.866Z [WARN]: ❌ No RM 000100 - KTP mismatch
+2025-08-09T03:52:15.989Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-09T03:52:15.989Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-09T03:52:15.991Z [WARN]: ❌ No RM 000100 - KTP mismatch
+2025-08-09T03:52:29.445Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-09T03:52:29.446Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-09T03:52:29.448Z [WARN]: ❌ No RM 000100 - KTP mismatch
+2025-08-09T03:54:49.817Z [INFO]: App start
+2025-08-09T03:55:22.260Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-09T03:55:22.261Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-09T03:55:22.284Z [WARN]: ❌ No RM 000100 - KTP mismatch
+2025-08-11T00:53:36.562Z [INFO]: App start
+2025-08-11T01:13:24.941Z [INFO]: App start
+2025-08-11T01:14:40.494Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-11T01:14:40.494Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-11T01:14:40.516Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-11T01:17:28.042Z [INFO]: App start
+2025-08-11T01:18:09.648Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-11T01:18:09.648Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-11T01:18:09.668Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-11T01:20:06.074Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-11T01:20:06.074Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-11T01:20:06.078Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-11T01:21:07.575Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-11T01:21:07.576Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-11T01:21:07.579Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-11T01:22:55.658Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-11T01:22:55.658Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-11T01:22:55.661Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-11T01:23:52.453Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-11T01:23:52.453Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-11T01:23:52.469Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-11T01:25:25.308Z [INFO]: App start
+2025-08-11T01:27:26.842Z [INFO]: App start
+2025-08-11T01:30:38.575Z [INFO]: App start
+2025-08-11T01:34:31.076Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-11T01:34:31.077Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-11T01:34:31.099Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-11T01:45:10.974Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-11T01:45:10.974Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-11T01:45:10.978Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-11T01:45:29.077Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-11T01:45:29.078Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-11T01:45:29.082Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-11T01:46:54.294Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-11T01:46:54.294Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-11T01:46:54.297Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-11T01:51:09.474Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-11T01:51:09.475Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-11T01:51:09.487Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-11T01:53:28.754Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-11T01:53:28.754Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-11T01:53:28.757Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-11T01:55:12.736Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-11T01:55:12.736Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-11T01:55:12.740Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-11T01:58:39.720Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-11T01:58:39.720Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-11T01:58:39.724Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-11T02:05:35.575Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-11T02:05:35.576Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-11T02:05:35.579Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-11T02:07:43.754Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-11T02:07:43.754Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-11T02:07:43.759Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-11T02:20:32.813Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-11T02:20:32.813Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-11T02:20:32.817Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-11T02:20:40.153Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-11T02:20:40.153Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-11T02:20:40.156Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-11T02:22:48.498Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-11T02:22:48.499Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-11T02:22:48.508Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-11T02:23:06.419Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-11T02:23:06.420Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-11T02:23:06.422Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-11T02:25:32.758Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-11T02:25:32.758Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-11T02:25:32.766Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-11T02:30:04.222Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-11T02:30:04.223Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-11T02:30:04.225Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-11T02:36:51.068Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-11T02:36:51.068Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-11T02:36:51.071Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-11T02:36:55.046Z [WARN]: 🚫 Pasien 000100 mencoba akses data pasien lain: 0001001
+2025-08-11T02:36:57.788Z [WARN]: 🚫 Pasien 000100 mencoba akses data pasien lain: 0001001
+2025-08-11T02:36:58.955Z [WARN]: 🚫 Pasien 000100 mencoba akses data pasien lain: 0001001
+2025-08-11T02:37:55.648Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-11T02:37:55.649Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-11T02:37:55.658Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-11T02:37:57.573Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-11T02:37:57.574Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-11T02:37:57.576Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-11T02:38:05.649Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-11T02:38:05.649Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-11T02:38:05.652Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-11T02:38:37.179Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-11T02:38:37.180Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-11T02:38:37.182Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-11T02:39:40.127Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-11T02:39:40.127Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-11T02:39:40.129Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-11T02:40:09.022Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-11T02:40:09.023Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-11T02:40:09.025Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-11T02:48:29.981Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-11T02:48:29.982Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-11T02:48:29.991Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-11T02:58:02.899Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-11T02:58:02.900Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-11T02:58:02.903Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-11T03:09:10.237Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-11T03:09:10.238Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-11T03:09:10.241Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-11T03:38:50.469Z [WARN]: 🚫 Pasien 000100 mencoba akses data pasien lain: 0001001
+2025-08-11T04:31:18.215Z [WARN]: 🚫 Pasien 000100 mencoba akses data pasien lain: 0001001
+2025-08-11T04:47:36.072Z [INFO]: App started on port 3001
+2025-08-11T05:37:34.443Z [INFO]: App start
+2025-08-11T05:52:38.933Z [INFO]: App started on port 3001
+2025-08-11T05:53:00.870Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-11T05:53:00.871Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-11T05:53:00.875Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-11T07:36:59.081Z [INFO]: App started on port 3001
+2025-08-12T06:22:15.649Z [INFO]: App started on port 3001
+2025-08-12T06:23:12.559Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-12T06:23:12.560Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-12T06:23:12.583Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-12T06:28:06.408Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-12T06:28:06.408Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-12T06:28:06.412Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-12T06:53:08.246Z [INFO]: App started on port 3001
+2025-08-12T06:54:39.124Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-12T06:54:39.124Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-12T06:54:39.150Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-12T06:56:12.999Z [INFO]: App started on port 3001
+2025-08-12T07:15:41.786Z [INFO]: App started on port 3001
+2025-08-12T07:20:57.714Z [INFO]: App started on port 3001
+2025-08-12T07:25:45.371Z [INFO]: App started on port 3001
+2025-08-12T07:28:52.411Z [INFO]: App started on port 3001
+2025-08-12T07:31:13.004Z [INFO]: App started on port 3001
+2025-08-12T07:35:19.911Z [INFO]: 🔐 Login attempt: no_rm=311040
+2025-08-12T07:35:19.912Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '311040' LIMIT 1
+2025-08-12T07:35:19.920Z [INFO]: ✅ Login success: no_rm=311040, nama=SENTOT JOKO ALI, TN
+2025-08-13T04:29:39.906Z [INFO]: App started on port 3001
+2025-08-13T04:41:09.546Z [INFO]: App started on port 3001
+2025-08-13T04:42:44.090Z [INFO]: App started on port 3001
+2025-08-13T04:44:18.312Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-13T04:44:18.312Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-13T04:44:18.333Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-13T04:44:38.183Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-13T04:44:38.183Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-13T04:44:38.188Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-14T01:03:04.605Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-14T01:03:04.608Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-14T01:03:04.624Z [WARN]: ❌ No RM 000100 - KTP mismatch
+2025-08-14T01:03:08.818Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-14T01:03:08.818Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-14T01:03:08.819Z [WARN]: ❌ No RM 000100 - KTP mismatch
+2025-08-14T01:03:37.446Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-14T01:03:37.446Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-14T01:03:37.448Z [WARN]: ❌ No RM 000100 - KTP mismatch
+2025-08-14T01:03:38.690Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-14T01:03:38.691Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-14T01:03:38.692Z [WARN]: ❌ No RM 000100 - KTP mismatch
+2025-08-14T01:04:29.619Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-14T01:04:29.619Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-14T01:04:29.621Z [WARN]: ❌ No RM 000100 - KTP mismatch
+2025-08-14T01:07:11.086Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-14T01:07:11.086Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-14T01:07:11.088Z [WARN]: ❌ No RM 000100 - KTP mismatch
+2025-08-14T01:07:19.787Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-14T01:07:19.787Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-14T01:07:19.789Z [WARN]: ❌ No RM 000100 - KTP mismatch
+2025-08-14T01:07:21.101Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-14T01:07:21.102Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-14T01:07:21.104Z [WARN]: ❌ No RM 000100 - KTP mismatch
+2025-08-14T01:08:45.946Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-14T01:08:45.946Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-14T01:08:45.948Z [WARN]: ❌ No RM 000100 - KTP mismatch
+2025-08-14T01:08:47.322Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-14T01:08:47.322Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-14T01:08:47.324Z [WARN]: ❌ No RM 000100 - KTP mismatch
+2025-08-14T01:09:26.831Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-14T01:09:26.831Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-14T01:09:26.836Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-14T01:09:37.886Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-14T01:09:37.886Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-14T01:09:37.889Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-14T01:26:08.781Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-14T01:26:08.782Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-14T01:26:08.785Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-14T01:28:58.695Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-14T01:28:58.695Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-14T01:28:58.698Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-14T01:32:59.552Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-14T01:32:59.553Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-14T01:32:59.557Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-14T01:45:23.620Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-14T01:45:23.621Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-14T01:45:23.625Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-14T01:55:53.085Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-14T01:55:53.085Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-14T01:55:53.091Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-14T02:04:57.591Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-14T02:04:57.592Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-14T02:04:57.597Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-14T03:10:49.002Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-14T03:10:49.006Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-14T03:10:49.021Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-14T03:12:28.193Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-14T03:12:28.194Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-14T03:12:28.199Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-14T03:15:14.377Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-14T03:15:14.378Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-14T03:15:14.382Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-14T03:42:19.088Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-14T03:42:19.089Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-14T03:42:19.092Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-14T03:44:31.786Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-14T03:44:31.787Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-14T03:44:31.792Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-14T03:52:05.321Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-14T03:52:05.322Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-14T03:52:05.326Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-14T03:55:25.856Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-14T03:55:25.856Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-14T03:55:25.864Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-14T03:55:29.925Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-14T03:55:29.925Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-14T03:55:29.929Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-14T03:58:43.085Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-14T03:58:43.085Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-14T03:58:43.088Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-14T04:02:18.494Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-14T04:02:18.495Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-14T04:02:18.498Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-14T04:06:35.815Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-14T04:06:35.815Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-14T04:06:35.821Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-14T06:40:30.660Z [INFO]: App started on port 3001
+2025-08-14T06:53:28.258Z [INFO]: 🔐 Login attempt: no_rm=000001
+2025-08-14T06:53:28.260Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000001' LIMIT 1
+2025-08-14T06:53:28.289Z [WARN]: ❌ No RM 000001 - KTP mismatch
+2025-08-14T06:53:44.222Z [INFO]: 🔐 Login attempt: no_rm=000001
+2025-08-14T06:53:44.223Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000001' LIMIT 1
+2025-08-14T06:53:44.226Z [WARN]: ❌ No RM 000001 - KTP mismatch
+2025-08-14T06:54:05.058Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-14T06:54:05.058Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-14T06:54:05.075Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-14T06:54:17.185Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-14T06:54:17.185Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-14T06:54:17.190Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-14T07:03:06.758Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-14T07:03:06.759Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-14T07:03:06.762Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-14T07:09:17.907Z [INFO]: App started on port 3001
+2025-08-15T01:46:28.412Z [INFO]: App started on port 3001
+2025-08-15T01:46:30.057Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-15T01:46:30.057Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-15T01:46:30.072Z [WARN]: ❌ No RM 000100 - KTP mismatch
+2025-08-15T01:47:12.838Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-15T01:47:12.839Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-15T01:47:12.845Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-15T01:48:13.692Z [WARN]: 🚫 Pasien 000100 mencoba akses data pasien lain: 0001001
+2025-08-15T01:48:31.728Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-15T01:48:31.729Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-15T01:48:31.733Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-15T02:50:20.110Z [INFO]: App started on port 3001
+2025-08-15T03:50:37.942Z [INFO]: App started on port 3001
+2025-08-15T04:27:17.524Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-15T04:27:17.526Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-15T04:27:17.552Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-16T00:45:39.264Z [INFO]: App started on port 3001
+2025-08-16T00:53:32.950Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-16T00:53:32.950Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-16T00:53:32.970Z [WARN]: ❌ No RM 000100 - KTP mismatch
+2025-08-16T00:54:18.083Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-16T00:54:18.084Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-16T00:54:18.090Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-16T00:59:01.283Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-16T00:59:01.283Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-16T00:59:01.287Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-16T01:29:46.049Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-16T01:29:46.049Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-16T01:29:46.053Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-16T01:30:49.463Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-16T01:30:49.463Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-16T01:30:49.468Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-16T01:45:40.049Z [INFO]: App started on port 3001
+2025-08-16T01:45:52.172Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-16T01:45:52.173Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-16T01:45:52.194Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-16T01:48:41.227Z [INFO]: App started on port 3001
+2025-08-16T01:54:27.378Z [INFO]: App started on port 3001
+2025-08-16T02:34:55.718Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-16T02:34:55.720Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-16T02:34:55.776Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-16T02:48:24.322Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-16T02:48:24.323Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-16T02:48:24.327Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-16T02:51:35.776Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-16T02:51:35.777Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-16T02:51:35.780Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-16T03:02:24.989Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-16T03:02:24.990Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-16T03:02:24.993Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-16T03:38:08.145Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-16T03:38:08.149Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-16T03:38:08.163Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-16T03:39:45.066Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-16T03:39:45.066Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-16T03:39:45.071Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-18T00:49:55.369Z [INFO]: App started on port 3001
+2025-08-18T00:56:47.213Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-18T00:56:47.214Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-18T00:56:47.241Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-18T00:58:33.467Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-18T00:58:33.468Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-18T00:58:33.471Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-18T01:54:19.210Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-18T01:54:19.212Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-18T01:54:19.221Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-18T02:15:58.431Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-18T02:15:58.432Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-18T02:15:58.437Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-18T02:24:22.406Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-18T02:24:22.408Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-18T02:24:22.413Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-18T02:24:26.539Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-18T02:24:26.539Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-18T02:24:26.545Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-18T02:26:24.912Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-18T02:26:24.913Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-18T02:26:24.916Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-18T04:15:58.306Z [INFO]: App started on port 3001
+2025-08-18T04:16:48.731Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-18T04:16:48.731Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-18T04:16:48.763Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-18T05:24:03.415Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-18T05:24:03.420Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-18T05:24:03.433Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-18T05:24:03.905Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-18T05:24:03.905Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-18T05:24:03.910Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-18T05:30:15.521Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-18T05:30:15.521Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-18T05:30:15.524Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-19T00:48:33.640Z [INFO]: App started on port 3001
+2025-08-19T00:49:29.656Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-19T00:49:29.657Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-19T00:49:29.679Z [WARN]: ❌ No RM 000100 - KTP mismatch
+2025-08-19T00:50:17.525Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-19T00:50:17.526Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-19T00:50:17.533Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-19T01:02:49.891Z [INFO]: 🔐 Login attempt: no_rm=000101
+2025-08-19T01:02:49.892Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000101' LIMIT 1
+2025-08-19T01:02:49.896Z [INFO]: ✅ Login success: no_rm=000101, nama=IQBAL FAIZIN.dr.TN
+2025-08-19T01:23:51.541Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-19T01:23:51.542Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-19T01:23:51.544Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-19T01:27:58.808Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-19T01:27:58.808Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-19T01:27:58.811Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-19T01:40:41.181Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-19T01:40:41.181Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-19T01:40:41.184Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-19T01:44:17.079Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-19T01:44:17.080Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-19T01:44:17.087Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-19T01:56:29.689Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-19T01:56:29.689Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-19T01:56:29.692Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-19T02:01:14.341Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-19T02:01:14.342Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-19T02:01:14.345Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-19T02:05:39.218Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-19T02:05:39.218Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-19T02:05:39.221Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-19T02:20:50.693Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-19T02:20:50.693Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-19T02:20:50.699Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-19T02:21:34.050Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-19T02:21:34.050Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-19T02:21:34.052Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-19T02:21:39.553Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-19T02:21:39.554Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-19T02:21:39.555Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-19T02:21:49.750Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-19T02:21:49.751Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-19T02:21:49.752Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-19T02:22:42.213Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-19T02:22:42.214Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-19T02:22:42.215Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-19T02:22:48.500Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-19T02:22:48.500Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-19T02:22:48.502Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-19T02:22:54.914Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-19T02:22:54.914Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-19T02:22:54.919Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-19T02:23:24.655Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-19T02:23:24.655Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-19T02:23:24.669Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-19T02:23:28.389Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-19T02:23:28.389Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-19T02:23:28.390Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-19T02:24:22.866Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-19T02:24:22.867Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-19T02:24:22.870Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-19T02:24:22.870Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-19T02:24:22.874Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-19T02:24:22.886Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-19T02:24:28.539Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-19T02:24:28.539Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-19T02:24:28.540Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-19T02:27:07.268Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-19T02:27:07.268Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-19T02:27:07.272Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-19T02:27:07.272Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-19T02:27:07.273Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-19T02:27:07.274Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-19T02:29:39.168Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-19T02:29:39.169Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-19T02:29:39.171Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-19T02:29:41.499Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-19T02:29:41.499Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-19T02:29:41.502Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-19T02:37:49.945Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-19T02:37:49.946Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-19T02:37:49.948Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-19T02:37:53.891Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-19T02:37:53.892Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-19T02:37:53.894Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-19T02:41:28.203Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-19T02:41:28.203Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-19T02:41:28.205Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-19T02:42:14.763Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-19T02:42:14.764Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-19T02:42:14.767Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-19T02:46:53.587Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-19T02:46:53.587Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-19T02:46:53.591Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-19T02:46:57.369Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-19T02:46:57.369Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-19T02:46:57.370Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-19T02:49:34.987Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-19T02:49:34.988Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-19T02:49:34.989Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-19T02:52:34.783Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-19T02:52:34.783Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-19T02:52:34.786Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-19T02:52:49.179Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-19T02:52:49.180Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-19T02:52:49.182Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-19T02:58:38.889Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-19T02:58:38.890Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-19T02:58:38.891Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-19T03:00:48.616Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-19T03:00:48.616Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-19T03:00:48.617Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-19T03:12:35.177Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-19T03:12:35.178Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-19T03:12:35.181Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-19T03:17:18.948Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-19T03:17:18.948Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-19T03:17:18.953Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-19T03:51:47.964Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-19T03:51:47.966Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-19T03:51:47.979Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-19T04:00:49.798Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-19T04:00:49.798Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-19T04:00:49.802Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-19T04:27:49.561Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-19T04:27:49.562Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-19T04:27:49.564Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-19T04:46:40.058Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-19T04:46:40.059Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-19T04:46:40.070Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-19T06:10:01.946Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-19T06:10:01.952Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-19T06:10:01.967Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-21T01:28:43.780Z [INFO]: App started on port 3001
+2025-08-21T01:32:15.129Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-21T01:32:15.129Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-21T01:32:15.152Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-21T01:33:11.655Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-21T01:33:11.656Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-21T01:33:11.661Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-21T01:34:00.742Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-21T01:34:00.742Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-21T01:34:00.746Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-21T01:37:15.118Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-21T01:37:15.119Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-21T01:37:15.122Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-21T01:47:33.216Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-21T01:47:33.216Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-21T01:47:33.219Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-21T02:14:16.384Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-21T02:14:16.385Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-21T02:14:16.387Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-21T02:21:43.167Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-21T02:21:43.168Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-21T02:21:43.170Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-21T02:28:19.386Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-21T02:28:19.386Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-21T02:28:19.390Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-22T03:24:04.792Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-22T03:24:04.794Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-22T03:24:04.807Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-23T01:08:16.819Z [INFO]: App started on port 3001
+2025-08-23T01:22:36.992Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-23T01:22:36.993Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-23T01:22:37.022Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-23T01:27:00.670Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-23T01:27:00.671Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-23T01:27:00.674Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-23T03:47:07.604Z [INFO]: App started on port 3001
+2025-08-23T05:44:59.930Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-23T05:44:59.934Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-23T05:45:00.101Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-23T05:45:20.872Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-23T05:45:20.873Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-23T05:45:20.881Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-23T05:47:39.727Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-08-23T05:47:39.729Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-08-23T05:47:39.734Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-08-25T01:23:01.669Z [INFO]: App started on port 3001
+2025-08-25T01:27:30.883Z [INFO]: App started on port 3001
+2025-08-25T01:30:16.465Z [INFO]: App started on port 3001
+2025-08-25T01:32:29.323Z [INFO]: App started on port 3001
+2025-08-25T01:32:37.925Z [INFO]: 🔐 Login attempt: USER_NAME=furqon
+2025-08-25T01:32:37.925Z [INFO]: 🛠️ Executing query with USER_NAME='furqon' and hidden password
+2025-08-25T01:32:40.699Z [INFO]: 🔐 Login attempt: USER_NAME=furqon
+2025-08-25T01:32:40.700Z [INFO]: 🛠️ Executing query with USER_NAME='furqon' and hidden password
+2025-08-25T01:35:50.289Z [INFO]: 🔐 Login attempt: USER_NAME=furqon
+2025-08-25T01:35:50.290Z [INFO]: 🛠️ Executing query with USER_NAME='furqon' and hidden password
+2025-08-25T01:35:56.054Z [INFO]: App started on port 3001
+2025-08-25T01:35:57.666Z [INFO]: 🔐 Login attempt: USER_NAME=furqon
+2025-08-25T01:35:57.666Z [INFO]: 🛠️ Executing query with USER_NAME='furqon' and hidden password
+2025-08-25T01:35:59.205Z [INFO]: 🔐 Login attempt: USER_NAME=furqon
+2025-08-25T01:35:59.205Z [INFO]: 🛠️ Executing query with USER_NAME='furqon' and hidden password
+2025-08-25T01:36:00.458Z [INFO]: 🔐 Login attempt: USER_NAME=furqon
+2025-08-25T01:36:00.458Z [INFO]: 🛠️ Executing query with USER_NAME='furqon' and hidden password
+2025-08-25T01:36:01.542Z [INFO]: 🔐 Login attempt: USER_NAME=furqon
+2025-08-25T01:36:01.542Z [INFO]: 🛠️ Executing query with USER_NAME='furqon' and hidden password
+2025-08-25T01:38:04.568Z [INFO]: App started on port 3001
+2025-08-25T01:38:06.276Z [INFO]: 🔐 Login attempt: USER_NAME=furqon
+2025-08-25T01:38:06.277Z [INFO]: 🛠️ Executing query with USER_NAME='furqon' and hidden password
+2025-08-25T01:38:07.491Z [INFO]: 🔐 Login attempt: USER_NAME=furqon
+2025-08-25T01:38:07.492Z [INFO]: 🛠️ Executing query with USER_NAME='furqon' and hidden password
+2025-08-25T01:38:08.629Z [INFO]: 🔐 Login attempt: USER_NAME=furqon
+2025-08-25T01:38:08.629Z [INFO]: 🛠️ Executing query with USER_NAME='furqon' and hidden password
+2025-08-25T01:38:47.415Z [INFO]: App started on port 3001
+2025-08-25T01:38:54.857Z [INFO]: 🔐 Login attempt: USER_NAME=furqon
+2025-08-25T01:38:54.857Z [INFO]: 🛠️ Executing query with USER_NAME='furqon' and hidden password
+2025-08-25T01:38:56.429Z [INFO]: 🔐 Login attempt: USER_NAME=furqon
+2025-08-25T01:38:56.429Z [INFO]: 🛠️ Executing query with USER_NAME='furqon' and hidden password
+2025-08-25T01:38:57.341Z [INFO]: 🔐 Login attempt: USER_NAME=furqon
+2025-08-25T01:38:57.341Z [INFO]: 🛠️ Executing query with USER_NAME='furqon' and hidden password
+2025-08-25T01:43:22.476Z [INFO]: App started on port 3001
+2025-08-25T01:43:24.618Z [INFO]: 🔐 Login attempt: USER_NAME=furqon
+2025-08-25T01:43:24.618Z [INFO]: 🛠️ Executing query with USER_NAME='furqon' and hidden password
+2025-08-25T01:43:26.054Z [INFO]: 🔐 Login attempt: USER_NAME=furqon
+2025-08-25T01:43:26.055Z [INFO]: 🛠️ Executing query with USER_NAME='furqon' and hidden password
+2025-08-25T01:44:32.524Z [INFO]: 🔐 Login attempt: USER_NAME=furqon
+2025-08-25T01:44:32.524Z [INFO]: 🛠️ Executing query with USER_NAME='furqon' and hidden password
+2025-08-25T01:44:33.638Z [INFO]: 🔐 Login attempt: USER_NAME=furqon
+2025-08-25T01:44:33.638Z [INFO]: 🛠️ Executing query with USER_NAME='furqon' and hidden password
+2025-08-25T01:44:38.355Z [INFO]: App started on port 3001
+2025-08-25T01:44:39.973Z [INFO]: 🔐 Login attempt: USER_NAME=furqon
+2025-08-25T01:44:39.974Z [INFO]: 🛠️ Executing query with USER_NAME='furqon' and hidden password
+2025-08-25T01:44:41.197Z [INFO]: 🔐 Login attempt: USER_NAME=furqon
+2025-08-25T01:44:41.198Z [INFO]: 🛠️ Executing query with USER_NAME='furqon' and hidden password
+2025-08-25T01:44:42.111Z [INFO]: 🔐 Login attempt: USER_NAME=furqon
+2025-08-25T01:44:42.112Z [INFO]: 🛠️ Executing query with USER_NAME='furqon' and hidden password
+2025-08-25T01:45:38.251Z [INFO]: App started on port 3001
+2025-08-25T01:45:41.387Z [INFO]: 🔐 Login attempt: USER_NAME=furqon
+2025-08-25T01:45:41.396Z [INFO]: 🛠️ Executing login query with USER_NAME and hidden password
+2025-08-25T01:45:41.402Z [WARN]: ❌ Login failed for USER_NAME=furqon
+2025-08-25T01:45:44.648Z [INFO]: 🔐 Login attempt: USER_NAME=furqon
+2025-08-25T01:45:44.649Z [INFO]: 🛠️ Executing login query with USER_NAME and hidden password
+2025-08-25T01:45:44.652Z [WARN]: ❌ Login failed for USER_NAME=furqon
+2025-08-25T01:49:40.782Z [INFO]: App started on port 3001
+2025-08-25T01:49:42.606Z [INFO]: 🔐 Login attempt: USER_NAME=furqon
+2025-08-25T01:49:42.614Z [INFO]: 🛠️ Executing login query with USER_NAME and hidden password
+2025-08-25T01:49:42.624Z [INFO]: ✅ Login success: USER_NAME=furqon
+2025-08-25T01:50:00.917Z [INFO]: 🔐 Login attempt: USER_NAME=furqon
+2025-08-25T01:50:00.919Z [INFO]: 🛠️ Executing login query with USER_NAME and hidden password
+2025-08-25T01:50:00.921Z [WARN]: ❌ Login failed for USER_NAME=furqon
+2025-08-25T01:50:03.105Z [INFO]: 🔐 Login attempt: USER_NAME=furqon
+2025-08-25T01:50:03.106Z [INFO]: 🛠️ Executing login query with USER_NAME and hidden password
+2025-08-25T01:50:03.108Z [WARN]: ❌ Login failed for USER_NAME=furqon
+2025-08-25T01:53:29.561Z [INFO]: 🔐 Login attempt: USER_NAME=furqon
+2025-08-25T01:53:29.562Z [INFO]: 🛠️ Executing login query with USER_NAME and hidden password
+2025-08-25T01:53:29.563Z [WARN]: ❌ Login failed for USER_NAME=furqon
+2025-08-25T01:53:30.777Z [INFO]: 🔐 Login attempt: USER_NAME=furqon
+2025-08-25T01:53:30.778Z [INFO]: 🛠️ Executing login query with USER_NAME and hidden password
+2025-08-25T01:53:30.779Z [WARN]: ❌ Login failed for USER_NAME=furqon
+2025-08-25T01:53:35.629Z [INFO]: App started on port 3001
+2025-08-25T01:53:37.784Z [INFO]: 🔐 Login attempt: USER_NAME=furqon
+2025-08-25T01:53:37.793Z [INFO]: 🛠️ Executing login query with USER_NAME and hidden password
+2025-08-25T01:53:37.799Z [WARN]: ❌ Login failed for USER_NAME=furqon
+2025-08-25T01:57:19.147Z [INFO]: 🔐 Login attempt: USER_NAME=furqon
+2025-08-25T01:57:19.149Z [INFO]: 🛠️ Executing login query with USER_NAME and hidden password
+2025-08-25T01:57:19.153Z [INFO]: ✅ Login success: USER_NAME=furqon
+2025-08-25T02:17:42.355Z [INFO]: App started on port 3001
+2025-08-25T02:18:13.035Z [INFO]: 🔐 Login attempt: USER_NAME=furqon
+2025-08-25T02:18:13.044Z [INFO]: 🛠️ Executing login query with USER_NAME and hidden password
+2025-08-25T02:18:13.051Z [INFO]: ✅ Login success: USER_NAME=furqon
+2025-08-25T02:19:40.495Z [INFO]: 🔐 Login attempt: USER_NAME=furqon
+2025-08-25T02:19:40.496Z [INFO]: 🛠️ Executing login query with USER_NAME and hidden password
+2025-08-25T02:19:40.499Z [INFO]: ✅ Login success: USER_NAME=furqon
+2025-08-25T02:20:03.810Z [INFO]: 🔐 Login attempt: USER_NAME=yusuf
+2025-08-25T02:20:03.811Z [INFO]: 🛠️ Executing login query with USER_NAME and hidden password
+2025-08-25T02:20:03.814Z [INFO]: ✅ Login success: USER_NAME=yusuf
+2025-08-25T02:21:53.831Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-25T02:21:53.831Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-25T02:21:53.835Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-25T02:22:00.367Z [INFO]: 🔐 Login attempt: USER_NAME=yusuf
+2025-08-25T02:22:00.368Z [INFO]: 🛠️ Executing login query with USER_NAME and hidden password
+2025-08-25T02:22:00.370Z [INFO]: ✅ Login success: USER_NAME=yusuf
+2025-08-25T02:23:35.633Z [INFO]: App started on port 3001
+2025-08-25T02:25:15.021Z [INFO]: 🔐 Login attempt: USER_NAME=yusuf
+2025-08-25T02:25:15.033Z [INFO]: 🛠️ Executing login query with USER_NAME and hidden password
+2025-08-25T02:25:15.043Z [INFO]: ✅ Login success: USER_NAME=yusuf
+2025-08-25T02:26:55.463Z [INFO]: App started on port 3001
+2025-08-25T02:27:01.132Z [INFO]: 🔐 Login attempt: USER_NAME=yusuf
+2025-08-25T02:27:01.156Z [INFO]: 🛠️ Executing login query with USER_NAME and hidden password
+2025-08-25T02:27:01.193Z [INFO]: ✅ Login success: USER_NAME=yusuf
+2025-08-25T02:35:52.976Z [INFO]: 🔐 Login attempt: USER_NAME=furqon
+2025-08-25T02:35:52.978Z [INFO]: 🛠️ Executing login query with USER_NAME and hidden password
+2025-08-25T02:35:52.980Z [INFO]: ✅ Login success: USER_NAME=furqon
+2025-08-25T02:36:11.432Z [INFO]: App started on port 3001
+2025-08-26T00:51:32.518Z [INFO]: App started on port 3001
+2025-08-26T00:52:00.190Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-26T00:52:00.190Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-26T00:52:00.207Z [WARN]: ❌ No RM 000100 - KTP mismatch
+2025-08-26T00:52:37.912Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-08-26T00:52:37.913Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-08-26T00:52:37.918Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-08-26T00:53:07.833Z [INFO]: 🔐 Login attempt: USER_NAME=admin
+2025-08-26T00:53:07.835Z [INFO]: 🛠️ Executing login query with USER_NAME and hidden password
+2025-08-26T00:53:07.841Z [INFO]: ✅ Login success: USER_NAME=admin
+2025-08-26T02:51:36.999Z [INFO]: App started on port 3001
+2025-08-26T02:55:38.409Z [INFO]: 🔐 Login attempt: USER_NAME=admin
+2025-08-26T02:55:38.422Z [INFO]: 🛠️ Executing login query with USER_NAME and hidden password
+2025-08-26T02:55:38.430Z [INFO]: ✅ Login success: USER_NAME=admin
+2025-08-26T02:56:16.147Z [INFO]: 🔐 Login attempt: USER_NAME=yusuf
+2025-08-26T02:56:16.148Z [INFO]: 🛠️ Executing login query with USER_NAME and hidden password
+2025-08-26T02:56:16.152Z [INFO]: ✅ Login success: USER_NAME=yusuf
+2025-08-26T02:58:34.563Z [INFO]: App started on port 3001
+2025-08-26T03:02:52.832Z [INFO]: App started on port 3001
+2025-08-26T03:03:39.203Z [INFO]: App started on port 3001
+2025-08-26T03:04:52.077Z [INFO]: 📝 Menambahkan berita baru
+2025-08-26T03:04:52.103Z [ERROR]: ❌ Gagal menambahkan berita: Unknown column 'gambar_url' in 'field list'
+2025-08-26T03:04:54.013Z [INFO]: 📝 Menambahkan berita baru
+2025-08-26T03:04:54.014Z [ERROR]: ❌ Gagal menambahkan berita: Unknown column 'gambar_url' in 'field list'
+2025-08-26T03:09:44.984Z [INFO]: 📝 Menambahkan berita baru
+2025-08-26T03:09:44.986Z [ERROR]: ❌ Gagal menambahkan berita: Unknown column 'gambar_url' in 'field list'
+2025-08-26T03:10:02.739Z [INFO]: App started on port 3001
+2025-08-26T03:10:04.721Z [INFO]: 📝 Menambahkan berita baru
+2025-08-26T03:10:04.745Z [ERROR]: ❌ Gagal menambahkan berita: Unknown column 'tanggal_dibuat' in 'field list'
+2025-08-26T03:10:06.398Z [INFO]: 📝 Menambahkan berita baru
+2025-08-26T03:10:06.400Z [ERROR]: ❌ Gagal menambahkan berita: Unknown column 'tanggal_dibuat' in 'field list'
+2025-08-26T03:10:38.735Z [INFO]: App started on port 3001
+2025-08-26T03:10:41.386Z [INFO]: 📝 Menambahkan berita baru
+2025-08-26T03:10:41.434Z [INFO]: ✅ Berita berhasil ditambahkan dengan id: 1
+2025-08-26T03:15:11.960Z [INFO]: 📝 Menambahkan berita baru
+2025-08-26T03:15:11.987Z [INFO]: ✅ Berita berhasil ditambahkan dengan id: 2
+2025-08-26T03:18:03.235Z [INFO]: 📝 Menambahkan berita baru
+2025-08-26T03:18:03.264Z [INFO]: ✅ Berita berhasil ditambahkan dengan id: 3
+2025-08-26T03:18:14.325Z [INFO]: App started on port 3001
+2025-08-26T03:18:16.581Z [INFO]: 📝 Menambahkan berita baru
+2025-08-26T03:18:16.623Z [INFO]: ✅ Berita berhasil ditambahkan dengan id: 4
+2025-08-26T03:24:21.968Z [INFO]: App started on port 3001
+2025-08-26T03:24:55.063Z [INFO]: App started on port 3001
+2025-08-26T03:30:52.227Z [INFO]: App started on port 3001
+2025-08-26T03:31:22.366Z [INFO]: App started on port 3001
+2025-08-26T03:35:57.953Z [INFO]: App started on port 3001
+2025-08-26T03:46:13.705Z [INFO]: 📝 Menambahkan berita baru
+2025-08-26T03:46:13.755Z [INFO]: ✅ Berita berhasil ditambahkan dengan id: 5
+2025-08-26T04:03:39.215Z [INFO]: 📝 Menambahkan berita baru
+2025-08-26T04:03:39.236Z [INFO]: ✅ Berita berhasil ditambahkan dengan id: 6
+2025-08-26T04:10:37.256Z [INFO]: App started on port 3001
+2025-08-26T04:12:36.964Z [INFO]: App started on port 3001
+2025-08-26T04:17:30.279Z [INFO]: App started on port 3001
+2025-08-26T04:17:32.367Z [INFO]: ✏️ Memperbarui berita dengan id: 5
+2025-08-26T04:17:32.397Z [INFO]: ✅ Berita dengan id 5 berhasil diperbarui
+2025-08-26T04:21:41.422Z [INFO]: ✏️ Memperbarui berita dengan id: 5
+2025-08-26T04:21:41.450Z [INFO]: ✅ Berita dengan id 5 berhasil diperbarui
+2025-08-26T04:21:47.145Z [INFO]: App started on port 3001
+2025-08-26T04:21:58.860Z [INFO]: ✏️ Memperbarui berita dengan id: 5
+2025-08-26T04:21:58.885Z [INFO]: ✅ Berita dengan id 5 berhasil diperbarui
+2025-08-26T04:22:01.477Z [INFO]: ✏️ Memperbarui berita dengan id: 5
+2025-08-26T04:22:01.493Z [INFO]: ✅ Berita dengan id 5 berhasil diperbarui
+2025-08-26T04:22:17.166Z [INFO]: ✏️ Memperbarui berita dengan id: 5
+2025-08-26T04:22:17.184Z [INFO]: ✅ Berita dengan id 5 berhasil diperbarui
+2025-08-26T04:22:56.958Z [INFO]: ✏️ Memperbarui berita dengan id: 5
+2025-08-26T04:22:56.984Z [INFO]: ✅ Berita dengan id 5 berhasil diperbarui
+2025-08-26T04:27:11.861Z [INFO]: App started on port 3001
+2025-08-26T04:27:15.228Z [INFO]: ✏️ Memperbarui berita dengan id: 5
+2025-08-26T04:27:15.255Z [INFO]: ✅ Berita dengan id 5 berhasil diperbarui
+2025-08-26T04:27:17.207Z [INFO]: ✏️ Memperbarui berita dengan id: 5
+2025-08-26T04:27:17.230Z [INFO]: ✅ Berita dengan id 5 berhasil diperbarui
+2025-08-26T04:27:18.580Z [INFO]: ✏️ Memperbarui berita dengan id: 5
+2025-08-26T04:27:18.606Z [INFO]: ✅ Berita dengan id 5 berhasil diperbarui
+2025-08-26T04:27:33.549Z [INFO]: ✏️ Memperbarui berita dengan id: 5
+2025-08-26T04:27:33.572Z [INFO]: ✅ Berita dengan id 5 berhasil diperbarui
+2025-08-26T04:36:58.796Z [INFO]: App started on port 3001
+2025-08-26T04:37:02.143Z [INFO]: ✏️ Memperbarui berita dengan id: 5
+2025-08-26T04:37:02.180Z [INFO]: ✅ Berita dengan id 5 berhasil diperbarui
+2025-08-26T04:37:03.698Z [INFO]: ✏️ Memperbarui berita dengan id: 5
+2025-08-26T04:37:03.721Z [INFO]: ✅ Berita dengan id 5 berhasil diperbarui
+2025-08-26T04:37:04.790Z [INFO]: ✏️ Memperbarui berita dengan id: 5
+2025-08-26T04:37:04.813Z [INFO]: ✅ Berita dengan id 5 berhasil diperbarui
+2025-08-26T04:37:06.561Z [INFO]: ✏️ Memperbarui berita dengan id: 5
+2025-08-26T04:37:06.613Z [INFO]: ✅ Berita dengan id 5 berhasil diperbarui
+2025-08-26T04:37:08.938Z [INFO]: 📝 Menambahkan berita baru
+2025-08-26T04:37:08.963Z [INFO]: ✅ Berita berhasil ditambahkan dengan id: 7
+2025-08-26T04:37:13.961Z [INFO]: ✏️ Memperbarui berita dengan id: 5
+2025-08-26T04:37:13.979Z [INFO]: ✅ Berita dengan id 5 berhasil diperbarui
+2025-08-26T04:37:15.402Z [INFO]: ✏️ Memperbarui berita dengan id: 5
+2025-08-26T04:37:15.448Z [INFO]: ✅ Berita dengan id 5 berhasil diperbarui
+2025-08-26T04:38:26.716Z [INFO]: ✏️ Memperbarui berita dengan id: 5
+2025-08-26T04:38:26.731Z [INFO]: ✅ Berita dengan id 5 berhasil diperbarui
+2025-08-26T04:44:37.673Z [INFO]: ✏️ Memperbarui berita dengan id: 5
+2025-08-26T04:44:37.694Z [INFO]: ✅ Berita dengan id 5 berhasil diperbarui
+2025-08-26T04:44:56.180Z [INFO]: 🗑️ Gambar lama C:\uploads\gambar\1756183477670-313456711.png berhasil dihapus
+2025-08-26T04:44:56.180Z [INFO]: ✏️ Memperbarui berita dengan id: 5
+2025-08-26T04:44:56.203Z [INFO]: ✅ Berita dengan id 5 berhasil diperbarui
+2025-08-26T05:18:07.843Z [INFO]: 🗑️ Gambar lama C:\uploads\gambar\1756183496177-642430703.png berhasil dihapus
+2025-08-26T05:18:07.843Z [INFO]: ✏️ Memperbarui berita dengan id: 5
+2025-08-26T05:18:07.860Z [INFO]: ✅ Berita dengan id 5 berhasil diperbarui
+2025-08-26T05:33:19.435Z [INFO]: 🗑️ Gambar lama C:\uploads\gambar\1756185487840-60779331.png berhasil dihapus
+2025-08-26T05:33:19.435Z [INFO]: ✏️ Memperbarui berita dengan id: 5
+2025-08-26T05:33:19.457Z [INFO]: ✅ Berita dengan id 5 berhasil diperbarui
+2025-08-26T05:33:30.256Z [INFO]: 🗑️ Gambar lama C:\uploads\gambar\1756186399430-686089279.png berhasil dihapus
+2025-08-26T05:33:30.256Z [INFO]: ✏️ Memperbarui berita dengan id: 5
+2025-08-26T05:33:30.273Z [INFO]: ✅ Berita dengan id 5 berhasil diperbarui
+2025-09-01T01:39:00.792Z [INFO]: App started on port 3001
+2025-09-01T01:41:18.356Z [INFO]: App started on port 3001
+2025-09-01T02:18:33.259Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-01T02:18:33.260Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-01T02:18:33.291Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-01T02:25:30.152Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-01T02:25:30.153Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-01T02:25:30.156Z [WARN]: ❌ No RM 000100 - KTP mismatch
+2025-09-01T02:25:43.263Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-01T02:25:43.263Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-01T02:25:43.266Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-01T02:33:43.608Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-01T02:33:43.608Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-01T02:33:43.611Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-01T02:35:04.315Z [INFO]: App started on port 3001
+2025-09-01T02:39:43.806Z [INFO]: App started on port 3001
+2025-09-01T02:41:47.212Z [INFO]: App started on port 3001
+2025-09-01T02:45:18.390Z [INFO]: App started on port 3001
+2025-09-01T02:45:21.248Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-09-01T02:45:21.248Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-09-01T02:45:21.284Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-09-01T02:46:53.273Z [INFO]: App started on port 3001
+2025-09-01T02:46:55.175Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-09-01T02:46:55.175Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-09-01T02:46:55.207Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-09-01T02:47:08.478Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-09-01T02:47:08.478Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-09-01T02:47:08.480Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-09-01T02:47:20.591Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-09-01T02:47:20.592Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-09-01T02:47:20.594Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-09-01T02:49:13.343Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-09-01T02:49:13.343Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-09-01T02:49:13.346Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-09-01T03:19:53.444Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-01T03:19:53.444Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-01T03:19:53.457Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-01T03:31:47.176Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-09-01T03:31:47.177Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-09-01T03:31:47.179Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-09-01T03:39:23.616Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-01T03:39:23.616Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-01T03:39:23.620Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-01T03:42:13.390Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-09-01T03:42:13.391Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-09-01T03:42:13.393Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-09-01T03:45:06.466Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-09-01T03:45:06.466Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-09-01T03:45:06.469Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-09-01T03:46:20.135Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-09-01T03:46:20.135Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-09-01T03:46:20.140Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-09-01T03:46:20.141Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-09-01T03:46:20.148Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-09-01T03:46:20.158Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-09-01T03:46:26.756Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-09-01T03:46:26.757Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-09-01T03:46:26.760Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-09-01T03:46:31.890Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-09-01T03:46:31.890Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-09-01T03:46:31.891Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-09-01T03:46:43.083Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-09-01T03:46:43.083Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-09-01T03:46:43.085Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-09-01T03:50:51.551Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-09-01T03:50:51.551Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-09-01T03:50:51.553Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-09-01T03:56:30.743Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-09-01T03:56:30.743Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-09-01T03:56:30.746Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-09-01T05:51:21.675Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-09-01T05:51:21.676Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-09-01T05:51:21.679Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-09-01T05:55:34.342Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-09-01T05:55:34.343Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-09-01T05:55:34.345Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-09-01T05:56:34.793Z [INFO]: 🔐 Login attempt: USER_NAME=yusuf
+2025-09-01T05:56:34.798Z [INFO]: 🛠️ Executing login query with USER_NAME and hidden password
+2025-09-01T05:56:34.804Z [INFO]: ✅ Login success: USER_NAME=yusuf
+2025-09-01T07:09:32.983Z [INFO]: App started on port 3001
+2025-09-01T07:13:53.363Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-09-01T07:13:53.364Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-09-01T07:13:53.389Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-09-01T07:14:26.737Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-01T07:14:26.738Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-01T07:14:26.744Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-01T07:15:03.526Z [ERROR]: ❌ Gagal mengambil berita dengan id 5: Table 'rssh_billing.berita' doesn't exist
+2025-09-01T07:15:31.059Z [ERROR]: ❌ Gagal mengambil berita dengan id 5: Table 'rssh_billing.berita' doesn't exist
+2025-09-01T07:15:32.225Z [ERROR]: ❌ Gagal mengambil berita dengan id 5: Table 'rssh_billing.berita' doesn't exist
+2025-09-01T07:17:28.249Z [INFO]: App started on port 3001
+2025-09-01T07:17:31.755Z [INFO]: 📄 Berita dengan id 5 berhasil diambil
+2025-09-01T07:19:17.412Z [INFO]: 📄 Berita dengan id 5 berhasil diambil
+2025-09-01T07:19:47.626Z [INFO]: 🔐 Login attempt: USER_NAME=yusuf
+2025-09-01T07:19:47.630Z [INFO]: 🛠️ Executing login query with USER_NAME and hidden password
+2025-09-01T07:19:47.638Z [INFO]: ✅ Login success: USER_NAME=yusuf
+2025-09-01T07:20:27.573Z [INFO]: 📝 Menambahkan berita baru
+2025-09-01T07:20:27.595Z [INFO]: ✅ Berita berhasil ditambahkan dengan id: 8
+2025-09-02T01:19:04.429Z [INFO]: App started on port 3001
+2025-09-02T01:20:01.450Z [INFO]: App started on port 3001
+2025-09-02T01:25:11.534Z [INFO]: App started on port 3001
+2025-09-02T01:28:16.907Z [INFO]: App started on port 3001
+2025-09-02T01:29:59.857Z [INFO]: App started on port 3001
+2025-09-02T01:35:05.454Z [INFO]: App started on port 3001
+2025-09-02T01:36:15.450Z [INFO]: App started on port 3001
+2025-09-02T01:39:12.286Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-02T01:39:12.287Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-02T01:39:12.306Z [WARN]: ❌ No RM 000100 - KTP mismatch
+2025-09-02T01:40:51.686Z [INFO]: 🔐 Login attempt: USER_NAME=yusuf
+2025-09-02T01:40:51.690Z [INFO]: 🛠️ Executing login query with USER_NAME and hidden password
+2025-09-02T01:40:51.695Z [INFO]: ✅ Login success: USER_NAME=yusuf
+2025-09-02T01:41:32.929Z [INFO]: ✏️ Memperbarui berita dengan id: 8
+2025-09-02T01:41:32.947Z [INFO]: ✅ Berita dengan id 8 berhasil diperbarui
+2025-09-02T01:42:00.175Z [INFO]: ✏️ Memperbarui berita dengan id: 8
+2025-09-02T01:42:00.189Z [INFO]: ✅ Berita dengan id 8 berhasil diperbarui
+2025-09-02T01:44:11.805Z [INFO]: 📄 Berita dengan id 5 berhasil diambil
+2025-09-02T01:44:33.615Z [INFO]: 📄 Berita dengan id 5 berhasil diambil
+2025-09-02T02:04:23.196Z [INFO]: App started on port 3001
+2025-09-02T02:04:27.528Z [INFO]: 📰 Berhasil mengambil 4 berita pada halaman 1
+2025-09-02T02:04:40.637Z [INFO]: 📰 Berhasil mengambil 4 berita pada halaman 1
+2025-09-02T02:05:54.250Z [INFO]: 📰 Berhasil mengambil 4 berita pada halaman 1
+2025-09-02T02:05:56.753Z [INFO]: 📰 Berhasil mengambil 4 berita pada halaman 1
+2025-09-02T02:06:10.690Z [INFO]: 📰 Berhasil mengambil 4 berita pada halaman 1
+2025-09-02T02:07:04.190Z [INFO]: 📰 Berhasil mengambil 4 berita pada halaman 1
+2025-09-02T02:10:41.068Z [INFO]: App started on port 3001
+2025-09-02T02:10:42.811Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: semua)
+2025-09-02T02:11:06.838Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: semua)
+2025-09-02T02:13:52.632Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: semua)
+2025-09-02T02:13:58.428Z [INFO]: App started on port 3001
+2025-09-02T02:14:01.482Z [INFO]: 📰 Ditemukan 1 berita pada halaman 1 (keyword: berita 4)
+2025-09-02T02:14:08.624Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: semua)
+2025-09-02T02:14:21.020Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: semua)
+2025-09-02T02:14:22.909Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: semua)
+2025-09-02T02:14:32.949Z [ERROR]: ❌ Gagal mencari berita: "search" is not allowed to be empty
+2025-09-02T02:14:42.417Z [INFO]: 📰 Ditemukan 1 berita pada halaman 1 (keyword: 1)
+2025-09-02T02:14:46.314Z [INFO]: 📰 Ditemukan 1 berita pada halaman 1 (keyword: 2)
+2025-09-02T02:14:50.125Z [ERROR]: ❌ Gagal mencari berita: "search" is not allowed to be empty
+2025-09-02T02:15:34.273Z [INFO]: App started on port 3001
+2025-09-02T02:15:36.237Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: semua)
+2025-09-02T02:15:43.560Z [INFO]: 📰 Ditemukan 1 berita pada halaman 1 (keyword: 1)
+2025-09-02T02:15:47.676Z [INFO]: 📰 Ditemukan 1 berita pada halaman 1 (keyword: 2)
+2025-09-02T02:15:52.666Z [INFO]: 📰 Ditemukan 1 berita pada halaman 1 (keyword: 3)
+2025-09-02T02:16:28.962Z [INFO]: 📰 Ditemukan 2 berita pada halaman 1 (keyword: 3)
+2025-09-02T02:26:37.992Z [INFO]: 📄 Berita dengan id 5 berhasil diambil
+2025-09-02T02:28:57.899Z [INFO]: 📄 Berita dengan id 5 berhasil diambil
+2025-09-02T02:29:03.712Z [INFO]: App started on port 3001
+2025-09-02T02:29:05.360Z [INFO]: 📄 Berita dengan id 5 berhasil diambil
+2025-09-02T02:29:09.768Z [INFO]: 📰 Ditemukan 2 berita pada halaman 1 (keyword: 3)
+2025-09-02T02:29:51.411Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: semua)
+2025-09-02T02:32:13.672Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-02T02:32:13.673Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-02T02:32:13.680Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-02T02:47:28.283Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-02T02:47:28.302Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-02T02:47:28.312Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-02T02:48:06.379Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: semua)
+2025-09-02T02:48:38.357Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-02T02:48:38.358Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-02T02:48:38.360Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-02T02:50:25.602Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: semua)
+2025-09-02T02:52:29.281Z [INFO]: 📰 Ditemukan 1 berita pada halaman 1 (keyword: berita 1)
+2025-09-02T02:59:14.221Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: semua)
+2025-09-02T02:59:21.440Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: b)
+2025-09-02T02:59:25.557Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: be)
+2025-09-02T02:59:28.013Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: semua)
+2025-09-02T02:59:29.742Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: b)
+2025-09-02T02:59:33.478Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: be)
+2025-09-02T02:59:35.420Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: ber)
+2025-09-02T02:59:37.714Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: beri)
+2025-09-02T02:59:39.964Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: berit)
+2025-09-02T02:59:43.373Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: berita)
+2025-09-02T02:59:46.762Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: berita )
+2025-09-02T02:59:48.411Z [INFO]: 📰 Ditemukan 1 berita pada halaman 1 (keyword: berita 1)
+2025-09-02T03:02:19.282Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: berita )
+2025-09-02T03:02:19.340Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: berita )
+2025-09-02T03:02:22.995Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: berita)
+2025-09-02T03:02:31.111Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: berit)
+2025-09-02T03:02:32.477Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: beri)
+2025-09-02T03:02:34.743Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: ber)
+2025-09-02T03:02:36.176Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: be)
+2025-09-02T03:02:37.677Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: b)
+2025-09-02T03:02:38.995Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: semua)
+2025-09-02T03:10:54.211Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: semua)
+2025-09-02T03:12:16.315Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: semua)
+2025-09-02T03:33:48.403Z [INFO]: 📰 Ditemukan 1 berita pada halaman 1 (keyword: berita 1)
+2025-09-02T03:38:56.272Z [INFO]: App started on port 3001
+2025-09-02T03:39:19.512Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-02T03:39:19.513Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-02T03:39:19.537Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-02T03:39:21.797Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: semua)
+2025-09-02T03:40:13.898Z [INFO]: 📰 Ditemukan 1 berita pada halaman 1 (keyword: berita 1)
+2025-09-02T03:43:38.681Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: b)
+2025-09-02T03:43:43.657Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: be)
+2025-09-02T03:43:46.995Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: semua)
+2025-09-02T03:43:52.331Z [INFO]: 📰 Ditemukan 2 berita pada halaman 1 (keyword: 3)
+2025-09-02T03:46:10.585Z [INFO]: 📰 Ditemukan 2 berita pada halaman 1 (keyword: 3)
+2025-09-02T03:46:12.132Z [INFO]: 📰 Ditemukan 2 berita pada halaman 1 (keyword: 3)
+2025-09-02T03:46:14.886Z [INFO]: 📰 Ditemukan 2 berita pada halaman 1 (keyword: 3)
+2025-09-02T03:46:16.934Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: semua)
+2025-09-02T03:46:21.933Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: semua)
+2025-09-02T03:51:58.927Z [INFO]: 📰 Ditemukan 1 berita pada halaman 1 (keyword: berita 1)
+2025-09-02T03:53:46.312Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: semua)
+2025-09-02T03:58:36.562Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: semua)
+2025-09-02T03:58:42.424Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: semua)
+2025-09-02T03:58:49.454Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: semua)
+2025-09-02T04:04:49.720Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: semua)
+2025-09-02T04:05:08.930Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: semua)
+2025-09-02T04:05:18.084Z [INFO]: 📰 Ditemukan 2 berita pada halaman 1 (keyword: 3)
+2025-09-02T04:05:24.247Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: semua)
+2025-09-02T04:05:24.745Z [INFO]: 📰 Ditemukan 1 berita pada halaman 1 (keyword: 1)
+2025-09-02T04:11:28.509Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: semua)
+2025-09-02T04:11:30.368Z [INFO]: 📰 Ditemukan 2 berita pada halaman 1 (keyword: 3)
+2025-09-02T04:11:46.360Z [INFO]: 📰 Ditemukan 1 berita pada halaman 1 (keyword: berita 2)
+2025-09-02T04:11:54.538Z [INFO]: 📰 Ditemukan 2 berita pada halaman 1 (keyword: berita 3)
+2025-09-02T04:13:10.924Z [INFO]: 🔐 Login attempt: USER_NAME=yusuf
+2025-09-02T04:13:10.926Z [INFO]: 🛠️ Executing login query with USER_NAME and hidden password
+2025-09-02T04:13:10.933Z [INFO]: ✅ Login success: USER_NAME=yusuf
+2025-09-02T04:13:21.041Z [INFO]: 📝 Menambahkan berita baru
+2025-09-02T04:13:21.064Z [INFO]: ✅ Berita berhasil ditambahkan dengan id: 9
+2025-09-02T04:13:23.186Z [INFO]: 📝 Menambahkan berita baru
+2025-09-02T04:13:23.224Z [INFO]: ✅ Berita berhasil ditambahkan dengan id: 10
+2025-09-02T04:13:24.185Z [INFO]: 📝 Menambahkan berita baru
+2025-09-02T04:13:24.206Z [INFO]: ✅ Berita berhasil ditambahkan dengan id: 11
+2025-09-02T04:13:25.146Z [INFO]: 📝 Menambahkan berita baru
+2025-09-02T04:13:25.168Z [INFO]: ✅ Berita berhasil ditambahkan dengan id: 12
+2025-09-02T04:13:26.109Z [INFO]: 📝 Menambahkan berita baru
+2025-09-02T04:13:26.131Z [INFO]: ✅ Berita berhasil ditambahkan dengan id: 13
+2025-09-02T04:13:27.042Z [INFO]: 📝 Menambahkan berita baru
+2025-09-02T04:13:27.064Z [INFO]: ✅ Berita berhasil ditambahkan dengan id: 14
+2025-09-02T04:13:27.981Z [INFO]: 📝 Menambahkan berita baru
+2025-09-02T04:13:27.998Z [INFO]: ✅ Berita berhasil ditambahkan dengan id: 15
+2025-09-02T04:13:28.923Z [INFO]: 📝 Menambahkan berita baru
+2025-09-02T04:13:28.947Z [INFO]: ✅ Berita berhasil ditambahkan dengan id: 16
+2025-09-02T04:13:30.045Z [INFO]: 📝 Menambahkan berita baru
+2025-09-02T04:13:30.085Z [INFO]: ✅ Berita berhasil ditambahkan dengan id: 17
+2025-09-02T04:13:31.062Z [INFO]: 📝 Menambahkan berita baru
+2025-09-02T04:13:31.081Z [INFO]: ✅ Berita berhasil ditambahkan dengan id: 18
+2025-09-02T04:13:33.563Z [INFO]: 📝 Menambahkan berita baru
+2025-09-02T04:13:33.581Z [INFO]: ✅ Berita berhasil ditambahkan dengan id: 19
+2025-09-02T04:13:39.228Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-02T04:14:00.789Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-02T04:15:05.692Z [INFO]: ✏️ Memperbarui berita dengan id: 19
+2025-09-02T04:15:05.707Z [INFO]: ✅ Berita dengan id 19 berhasil diperbarui
+2025-09-02T04:15:17.780Z [INFO]: ✏️ Memperbarui berita dengan id: 18
+2025-09-02T04:15:17.799Z [INFO]: ✅ Berita dengan id 18 berhasil diperbarui
+2025-09-02T04:15:22.314Z [INFO]: ✏️ Memperbarui berita dengan id: 17
+2025-09-02T04:15:22.336Z [INFO]: ✅ Berita dengan id 17 berhasil diperbarui
+2025-09-02T04:15:26.706Z [INFO]: ✏️ Memperbarui berita dengan id: 16
+2025-09-02T04:15:26.729Z [INFO]: ✅ Berita dengan id 16 berhasil diperbarui
+2025-09-02T04:15:30.428Z [INFO]: ✏️ Memperbarui berita dengan id: 15
+2025-09-02T04:15:30.450Z [INFO]: ✅ Berita dengan id 15 berhasil diperbarui
+2025-09-02T04:15:33.712Z [INFO]: ✏️ Memperbarui berita dengan id: 14
+2025-09-02T04:15:33.735Z [INFO]: ✅ Berita dengan id 14 berhasil diperbarui
+2025-09-02T04:15:37.236Z [INFO]: ✏️ Memperbarui berita dengan id: 13
+2025-09-02T04:15:37.249Z [INFO]: ✅ Berita dengan id 13 berhasil diperbarui
+2025-09-02T04:15:40.254Z [INFO]: ✏️ Memperbarui berita dengan id: 12
+2025-09-02T04:15:40.266Z [INFO]: ✅ Berita dengan id 12 berhasil diperbarui
+2025-09-02T04:15:43.161Z [INFO]: ✏️ Memperbarui berita dengan id: 11
+2025-09-02T04:15:43.184Z [INFO]: ✅ Berita dengan id 11 berhasil diperbarui
+2025-09-02T04:15:50.508Z [INFO]: ✏️ Memperbarui berita dengan id: 10
+2025-09-02T04:15:50.524Z [INFO]: ✅ Berita dengan id 10 berhasil diperbarui
+2025-09-02T04:15:54.305Z [INFO]: ✏️ Memperbarui berita dengan id: 9
+2025-09-02T04:15:54.325Z [INFO]: ✅ Berita dengan id 9 berhasil diperbarui
+2025-09-02T04:16:09.158Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-02T04:16:09.159Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-02T04:16:09.162Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-02T04:16:10.931Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-02T04:16:50.508Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-02T04:16:54.084Z [INFO]: 📰 Ditemukan 5 berita pada halaman 2 (keyword: semua)
+2025-09-02T04:17:34.108Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-02T04:18:21.305Z [INFO]: 📰 Ditemukan 5 berita pada halaman 2 (keyword: semua)
+2025-09-02T04:20:38.472Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-02T04:21:47.176Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-02T06:57:25.526Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-02T06:57:25.533Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-02T06:57:25.551Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-02T06:57:27.825Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-02T06:57:33.079Z [INFO]: 📰 Ditemukan 5 berita pada halaman 2 (keyword: semua)
+2025-09-02T06:57:33.303Z [INFO]: 📰 Ditemukan 5 berita pada halaman 2 (keyword: semua)
+2025-09-02T06:57:34.481Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-02T06:57:34.871Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-02T06:57:35.955Z [INFO]: 📰 Ditemukan 5 berita pada halaman 2 (keyword: semua)
+2025-09-02T06:57:36.350Z [INFO]: 📰 Ditemukan 5 berita pada halaman 2 (keyword: semua)
+2025-09-02T06:57:37.398Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-02T06:57:37.718Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-02T06:57:38.882Z [INFO]: 📰 Ditemukan 5 berita pada halaman 2 (keyword: semua)
+2025-09-02T06:57:39.209Z [INFO]: 📰 Ditemukan 5 berita pada halaman 2 (keyword: semua)
+2025-09-02T06:57:41.564Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-02T06:57:42.035Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-02T06:58:27.529Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-02T06:58:27.530Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-02T06:58:27.534Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-02T06:58:29.361Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-02T06:58:43.289Z [INFO]: 📰 Ditemukan 5 berita pada halaman 2 (keyword: semua)
+2025-09-02T06:58:43.792Z [INFO]: 📰 Ditemukan 5 berita pada halaman 2 (keyword: semua)
+2025-09-02T06:58:46.411Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-02T06:58:46.703Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-02T07:02:01.242Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-02T07:09:12.298Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-02T07:12:55.374Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-02T07:12:55.374Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-02T07:12:55.377Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-02T07:12:57.545Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-02T07:17:20.207Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-02T07:17:20.208Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-02T07:17:20.211Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-02T07:17:23.192Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-02T07:19:10.207Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-02T07:19:37.128Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-02T07:19:37.129Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-02T07:19:37.131Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-02T07:19:38.676Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-02T07:20:27.374Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-02T07:20:40.267Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-02T07:24:48.027Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-02T07:25:31.994Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-02T07:25:56.221Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-09-02T07:25:56.221Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-09-02T07:25:56.227Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-09-02T07:35:41.281Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-09-02T07:35:41.282Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-09-02T07:35:41.284Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-09-02T07:35:55.184Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-02T07:42:55.239Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-02T07:45:27.454Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-02T07:45:27.454Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-02T07:45:27.458Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-02T07:56:59.457Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-02T07:56:59.459Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-02T07:56:59.463Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-02T08:00:47.800Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-02T08:02:32.038Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: 3)
+2025-09-02T08:07:50.719Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: 3)
+2025-09-02T08:08:03.562Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-02T08:08:24.243Z [INFO]: 📰 Ditemukan 2 berita pada halaman 1 (keyword: berita 3)
+2025-09-02T08:08:55.916Z [INFO]: 🔐 Login attempt: USER_NAME=yusuf
+2025-09-02T08:08:55.919Z [INFO]: 🛠️ Executing login query with USER_NAME and hidden password
+2025-09-02T08:08:55.923Z [INFO]: ✅ Login success: USER_NAME=yusuf
+2025-09-02T08:09:44.101Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-02T08:09:44.101Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-02T08:09:44.107Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-03T01:44:17.708Z [INFO]: App started on port 3001
+2025-09-03T01:44:20.989Z [INFO]: 📝 Menambahkan berita baru
+2025-09-03T01:44:21.041Z [INFO]: ✅ Berita berhasil ditambahkan dengan UUID: 2050efd4-b138-4946-a58d-b48ac8d3dfd5
+2025-09-03T01:47:49.068Z [INFO]: 📝 Menambahkan berita baru
+2025-09-03T01:47:49.085Z [INFO]: ✅ Berita berhasil ditambahkan dengan UUID: 6cedf600-8067-4644-9092-9894e0f0410d
+2025-09-03T01:47:52.387Z [INFO]: 📝 Menambahkan berita baru
+2025-09-03T01:47:52.410Z [INFO]: ✅ Berita berhasil ditambahkan dengan UUID: 48723fe5-91b6-49ae-9f6a-7774371a4cc4
+2025-09-03T01:48:26.873Z [INFO]: App started on port 3001
+2025-09-03T01:50:17.343Z [INFO]: App started on port 3001
+2025-09-03T01:51:51.607Z [INFO]: App started on port 3001
+2025-09-03T01:51:53.341Z [INFO]: 📝 Menambahkan berita baru
+2025-09-03T01:51:53.381Z [INFO]: ✅ Berita berhasil ditambahkan dengan UUID: f85ea5aa-a33f-4eae-9af8-59cce3d536a3
+2025-09-03T01:55:29.014Z [INFO]: App started on port 3001
+2025-09-03T01:58:31.264Z [INFO]: App started on port 3001
+2025-09-03T02:00:26.848Z [INFO]: 📝 Menambahkan berita baru
+2025-09-03T02:00:26.913Z [INFO]: ✅ Berita berhasil ditambahkan dengan UUID: 1c4462d6-692c-4347-b65e-3922aba5ce0b
+2025-09-03T02:02:03.979Z [INFO]: 🗑️ Gambar lama C:\uploads\gambar\1756786554298-94609617.png berhasil dihapus
+2025-09-03T02:02:03.980Z [INFO]: ✏️ Memperbarui berita dengan id: 9
+2025-09-03T02:02:03.997Z [INFO]: ✅ Berita dengan id 9 berhasil diperbarui
+2025-09-03T02:03:01.641Z [INFO]: 📝 Menambahkan berita baru
+2025-09-03T02:03:01.657Z [INFO]: ✅ Berita berhasil ditambahkan dengan UUID: 969163ba-9181-44cb-8891-391b9f51d445
+2025-09-03T02:03:24.057Z [INFO]: 🗑️ Gambar lama C:\uploads\gambar\1756864981636-459094624.png berhasil dihapus
+2025-09-03T02:03:24.058Z [INFO]: ✏️ Memperbarui berita dengan id: 969163ba-9181-44cb-8891-391b9f51d445
+2025-09-03T02:03:24.073Z [INFO]: ✅ Berita dengan id 969163ba-9181-44cb-8891-391b9f51d445 berhasil diperbarui
+2025-09-03T02:04:39.104Z [INFO]: 📝 Menambahkan berita baru
+2025-09-03T02:04:39.116Z [INFO]: ✅ Berita berhasil ditambahkan dengan UUID: 56a6dda7-2d59-4fe6-810f-426946e2e098
+2025-09-03T02:04:45.285Z [INFO]: App started on port 3001
+2025-09-03T02:04:46.945Z [INFO]: 📝 Menambahkan berita baru
+2025-09-03T02:04:46.983Z [INFO]: ✅ Berita berhasil ditambahkan dengan UUID: 7aef8d35-9a03-4a38-a067-fb750b495c80
+2025-09-03T02:05:15.830Z [INFO]: 📝 Menambahkan berita baru
+2025-09-03T02:05:15.850Z [INFO]: ✅ Berita berhasil ditambahkan dengan UUID: 4080d824-ca92-4400-817c-8bc8d00648a4
+2025-09-03T02:05:16.710Z [INFO]: 📝 Menambahkan berita baru
+2025-09-03T02:05:16.725Z [INFO]: ✅ Berita berhasil ditambahkan dengan UUID: 5bf1b0ec-e1ca-470e-b4e7-dc029caccee6
+2025-09-03T02:05:17.718Z [INFO]: 📝 Menambahkan berita baru
+2025-09-03T02:05:17.733Z [INFO]: ✅ Berita berhasil ditambahkan dengan UUID: 6e933ae1-e919-4d9c-8585-290d3de04108
+2025-09-03T02:05:18.573Z [INFO]: 📝 Menambahkan berita baru
+2025-09-03T02:05:18.591Z [INFO]: ✅ Berita berhasil ditambahkan dengan UUID: 4e137d4e-fbcc-4aa8-a432-9eda1275f607
+2025-09-03T02:05:19.490Z [INFO]: 📝 Menambahkan berita baru
+2025-09-03T02:05:19.508Z [INFO]: ✅ Berita berhasil ditambahkan dengan UUID: 890021bc-17ad-4b26-a207-d5a3e9f3fcb7
+2025-09-03T02:05:20.358Z [INFO]: 📝 Menambahkan berita baru
+2025-09-03T02:05:20.375Z [INFO]: ✅ Berita berhasil ditambahkan dengan UUID: 2d44ee94-b1e5-46c8-982f-02982c7657bc
+2025-09-03T02:05:32.038Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-03T02:05:32.038Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-03T02:05:32.047Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-03T02:05:57.858Z [INFO]: 📰 Ditemukan 2 berita pada halaman 1 (keyword: berita 3)
+2025-09-03T02:06:16.842Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T02:19:36.253Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: asu)
+2025-09-03T02:19:46.192Z [INFO]: 📰 Ditemukan 0 berita pada halaman 1 (keyword: zzzzzzzzzzzzz)
+2025-09-03T02:22:24.889Z [INFO]: App started on port 3001
+2025-09-03T02:22:30.072Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T02:23:08.961Z [INFO]: App started on port 3001
+2025-09-03T02:23:11.607Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T02:23:21.985Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: a)
+2025-09-03T02:28:35.187Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T02:28:41.279Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T02:28:47.799Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T02:36:14.385Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T02:36:36.837Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T02:36:54.299Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-09-03T02:36:54.300Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-09-03T02:36:54.305Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-09-03T02:37:06.781Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T02:37:17.491Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T02:37:32.019Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T02:37:32.828Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T02:41:23.618Z [INFO]: App started on port 3001
+2025-09-03T03:30:07.280Z [INFO]: App started on port 3001
+2025-09-03T03:32:19.659Z [INFO]: App started on port 3001
+2025-09-03T03:32:21.735Z [INFO]: ✅ Pasien 000100 mengakses QR untuk no_rm: 000100
+2025-09-03T03:32:21.736Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ?
+    LIMIT 1 PARAMS: ["000100"]
+2025-09-03T03:32:21.799Z [INFO]: ✅ QR code berhasil dibuat untuk pasien: 000100
+2025-09-03T03:47:39.167Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-03T03:47:39.168Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-03T03:47:39.174Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-03T03:47:43.182Z [INFO]: ✅ Pasien 000100 mengakses QR untuk no_rm: 000100
+2025-09-03T03:47:43.182Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ?
+    LIMIT 1 PARAMS: ["000100"]
+2025-09-03T03:47:43.208Z [INFO]: ✅ QR code berhasil dibuat untuk pasien: 000100
+2025-09-03T03:48:34.518Z [INFO]: ✅ Pasien 000100 mengakses QR untuk no_rm: 000100
+2025-09-03T03:48:34.518Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ?
+    LIMIT 1 PARAMS: ["000100"]
+2025-09-03T03:48:34.551Z [INFO]: ✅ QR code berhasil dibuat untuk pasien: 000100
+2025-09-03T03:48:54.387Z [INFO]: ✅ Pasien 000100 mengakses QR untuk no_rm: 000100
+2025-09-03T03:48:54.388Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ?
+    LIMIT 1 PARAMS: ["000100"]
+2025-09-03T03:48:54.398Z [INFO]: ✅ QR code berhasil dibuat untuk pasien: 000100
+2025-09-03T03:48:59.994Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-09-03T03:48:59.994Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-09-03T03:49:00.000Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-09-03T03:49:15.406Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T03:49:36.860Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T03:49:37.392Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: b)
+2025-09-03T03:49:37.890Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: be)
+2025-09-03T03:49:38.820Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: ber)
+2025-09-03T03:49:39.071Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: be)
+2025-09-03T03:49:39.210Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: b)
+2025-09-03T03:49:39.937Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T03:49:40.250Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: k)
+2025-09-03T03:49:40.417Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: ko)
+2025-09-03T03:49:40.767Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: kom)
+2025-09-03T03:49:41.096Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T03:49:41.110Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T03:49:44.364Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T03:49:44.537Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T03:49:44.677Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T03:49:44.815Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: kom)
+2025-09-03T03:49:45.009Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: ko)
+2025-09-03T03:49:45.171Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: k)
+2025-09-03T03:49:45.836Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T03:49:46.086Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: b)
+2025-09-03T03:49:46.221Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: be)
+2025-09-03T03:49:46.678Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T03:49:46.898Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: be)
+2025-09-03T03:49:47.110Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: b)
+2025-09-03T03:49:47.697Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T03:49:47.956Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: b)
+2025-09-03T03:49:48.081Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: be)
+2025-09-03T03:49:48.331Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: ber)
+2025-09-03T03:49:48.550Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: beri)
+2025-09-03T03:49:48.668Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: berit)
+2025-09-03T03:49:49.396Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: berita)
+2025-09-03T03:49:49.628Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: berit)
+2025-09-03T03:49:49.733Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: beri)
+2025-09-03T03:49:49.938Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: ber)
+2025-09-03T03:49:50.051Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: be)
+2025-09-03T03:49:50.287Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: b)
+2025-09-03T03:49:50.945Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T03:49:51.084Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: b)
+2025-09-03T03:49:51.334Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: be)
+2025-09-03T03:49:51.511Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: ber)
+2025-09-03T03:49:51.641Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: beri)
+2025-09-03T03:49:51.759Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: berit)
+2025-09-03T03:49:51.961Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: berita)
+2025-09-03T03:49:52.273Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: berita )
+2025-09-03T03:49:53.025Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T03:49:53.396Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: berita )
+2025-09-03T03:49:55.863Z [INFO]: 📰 Ditemukan 1 berita pada halaman 1 (keyword: berita 1)
+2025-09-03T03:49:56.071Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: berita )
+2025-09-03T03:49:56.254Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: berita)
+2025-09-03T03:49:56.461Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: berit)
+2025-09-03T03:49:56.694Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: beri)
+2025-09-03T03:49:56.895Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: ber)
+2025-09-03T03:49:57.008Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: be)
+2025-09-03T03:49:57.213Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: b)
+2025-09-03T03:49:57.780Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T03:49:58.064Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: k)
+2025-09-03T03:49:58.181Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: ko)
+2025-09-03T03:49:58.496Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: kom)
+2025-09-03T03:49:58.653Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T03:49:58.658Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T03:50:04.984Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T03:50:05.142Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T03:50:05.309Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T03:50:05.466Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: kom)
+2025-09-03T03:50:05.660Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: ko)
+2025-09-03T03:50:05.812Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: k)
+2025-09-03T03:50:06.393Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T03:50:06.653Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T03:50:06.781Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T03:50:06.939Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T03:50:07.096Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T03:54:28.954Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T03:59:25.694Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-03T03:59:25.694Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-03T03:59:25.704Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-03T03:59:30.578Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T03:59:41.648Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T03:59:42.408Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T03:59:48.966Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T03:59:49.258Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T03:59:49.279Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T03:59:49.393Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T03:59:49.503Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T03:59:55.853Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T03:59:56.013Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T03:59:56.178Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T03:59:56.328Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T03:59:56.677Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T03:59:58.060Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: a)
+2025-09-03T03:59:59.327Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: aa)
+2025-09-03T03:59:59.564Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: a)
+2025-09-03T04:00:00.882Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T04:00:01.005Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: b)
+2025-09-03T04:00:01.201Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: be)
+2025-09-03T04:00:01.669Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: ber)
+2025-09-03T04:00:01.937Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T04:00:02.049Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T04:00:02.184Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T04:00:02.618Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T04:00:02.793Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T04:00:02.938Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T04:00:03.076Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T04:00:03.247Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: ber)
+2025-09-03T04:00:03.448Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: be)
+2025-09-03T04:00:03.585Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: b)
+2025-09-03T04:00:04.273Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T04:00:04.428Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: b)
+2025-09-03T04:00:04.831Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: be)
+2025-09-03T04:00:04.948Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: ber)
+2025-09-03T04:00:05.363Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: beri)
+2025-09-03T04:00:05.470Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: berit)
+2025-09-03T04:00:05.687Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: berita)
+2025-09-03T04:00:06.731Z [INFO]: 📰 Ditemukan 4 berita pada halaman 1 (keyword: berita )
+2025-09-03T04:00:06.944Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: berita)
+2025-09-03T04:00:07.262Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: berit)
+2025-09-03T04:00:07.278Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: berit)
+2025-09-03T04:00:07.411Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: ber)
+2025-09-03T04:00:07.638Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: be)
+2025-09-03T04:00:07.761Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: b)
+2025-09-03T04:00:08.413Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T04:00:08.551Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: b)
+2025-09-03T04:00:09.150Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: be)
+2025-09-03T04:00:09.375Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: ber)
+2025-09-03T04:00:10.079Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: beri)
+2025-09-03T04:00:10.205Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: berit)
+2025-09-03T04:00:11.153Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: berita)
+2025-09-03T04:00:12.912Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T04:00:14.510Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T04:00:15.115Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T04:00:15.444Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: berita)
+2025-09-03T04:00:17.084Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T04:00:17.329Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: berita)
+2025-09-03T04:00:22.311Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T04:01:15.437Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: berita)
+2025-09-03T04:01:15.639Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: berit)
+2025-09-03T04:01:15.773Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: beri)
+2025-09-03T04:01:15.983Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: ber)
+2025-09-03T04:01:16.092Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: be)
+2025-09-03T04:01:16.218Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: b)
+2025-09-03T04:01:21.785Z [INFO]: ✅ Pasien 000100 mengakses QR untuk no_rm: 000100
+2025-09-03T04:01:21.786Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ?
+    LIMIT 1 PARAMS: ["000100"]
+2025-09-03T04:01:21.795Z [INFO]: ✅ QR code berhasil dibuat untuk pasien: 000100
+2025-09-03T04:01:27.164Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T04:01:31.291Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-09-03T04:01:31.291Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-09-03T04:01:31.293Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-09-03T04:03:37.356Z [INFO]: ✅ Pasien 000100 mengakses QR untuk no_rm: 000100
+2025-09-03T04:03:37.357Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ?
+    LIMIT 1 PARAMS: ["000100"]
+2025-09-03T04:03:37.366Z [INFO]: ✅ QR code berhasil dibuat untuk pasien: 000100
+2025-09-03T04:10:57.030Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T04:10:59.854Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T04:11:00.358Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T04:11:13.108Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T04:11:24.460Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T04:11:51.031Z [INFO]: 📰 Ditemukan 6 berita pada halaman 3 (keyword: semua)
+2025-09-03T04:11:51.403Z [INFO]: 📰 Ditemukan 6 berita pada halaman 3 (keyword: semua)
+2025-09-03T04:11:52.334Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T04:11:52.769Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T04:11:55.808Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T04:11:56.103Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T04:11:57.524Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T04:11:57.877Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T04:12:15.326Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T04:12:41.765Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T04:13:51.548Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T04:13:55.026Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T04:13:55.338Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T04:13:55.951Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T04:13:56.432Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T04:15:27.705Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T04:15:32.744Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T04:17:27.426Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T04:17:48.595Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T04:19:04.797Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T04:19:34.764Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T04:19:50.890Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T04:19:51.188Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T04:20:00.065Z [INFO]: 📰 Ditemukan 6 berita pada halaman 3 (keyword: semua)
+2025-09-03T04:20:00.276Z [INFO]: 📰 Ditemukan 6 berita pada halaman 3 (keyword: semua)
+2025-09-03T04:20:01.893Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T04:20:02.167Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T04:20:03.159Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T04:20:03.406Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T04:22:29.176Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T04:22:38.675Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T04:22:38.883Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: d)
+2025-09-03T04:22:39.096Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: da)
+2025-09-03T04:22:39.235Z [INFO]: 📰 Ditemukan 9 berita pada halaman 1 (keyword: daa)
+2025-09-03T04:22:39.338Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T04:22:41.435Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T04:22:41.685Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T04:22:41.857Z [INFO]: 📰 Ditemukan 9 berita pada halaman 1 (keyword: daa)
+2025-09-03T04:22:42.063Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: da)
+2025-09-03T04:22:42.289Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: d)
+2025-09-03T04:22:43.310Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T04:22:43.452Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: s)
+2025-09-03T04:22:43.660Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: si)
+2025-09-03T04:22:43.810Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T04:22:46.228Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T04:22:46.443Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T04:22:46.622Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: si)
+2025-09-03T04:22:46.798Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: s)
+2025-09-03T04:22:50.153Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T04:22:50.287Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: d)
+2025-09-03T04:22:50.481Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: da)
+2025-09-03T04:22:50.741Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T04:22:55.707Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T04:22:55.942Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-03T04:22:56.165Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: da)
+2025-09-03T04:22:56.343Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: d)
+2025-09-03T04:23:13.487Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T04:23:13.787Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T04:23:15.321Z [INFO]: 📰 Ditemukan 6 berita pada halaman 3 (keyword: semua)
+2025-09-03T04:23:15.513Z [INFO]: 📰 Ditemukan 6 berita pada halaman 3 (keyword: semua)
+2025-09-03T04:23:17.708Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T04:23:17.968Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T04:24:45.475Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T04:33:55.018Z [INFO]: 📰 Ditemukan 6 berita pada halaman 3 (keyword: semua)
+2025-09-03T04:33:55.256Z [INFO]: 📰 Ditemukan 6 berita pada halaman 3 (keyword: semua)
+2025-09-03T04:34:01.109Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T04:34:01.377Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T04:34:02.346Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T04:34:02.590Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T04:34:19.244Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T05:05:30.019Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T05:05:36.578Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T05:05:36.853Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T05:05:40.073Z [INFO]: 📰 Ditemukan 6 berita pada halaman 3 (keyword: semua)
+2025-09-03T05:05:40.320Z [INFO]: 📰 Ditemukan 6 berita pada halaman 3 (keyword: semua)
+2025-09-03T05:05:42.290Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T05:05:42.677Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T05:05:51.854Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T05:05:52.122Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-03T05:05:53.593Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T05:05:53.877Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-03T05:05:54.401Z [INFO]: 📰 Ditemukan 6 berita pada halaman 3 (keyword: semua)
+2025-09-03T05:05:54.618Z [INFO]: 📰 Ditemukan 6 berita pada halaman 3 (keyword: semua)
+2025-09-04T00:59:15.190Z [INFO]: App started on port 3001
+2025-09-04T03:44:14.032Z [INFO]: App started on port 3001
+2025-09-04T03:44:22.931Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-04T03:44:22.931Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-04T03:44:22.952Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-04T03:48:37.335Z [INFO]: App started on port 3001
+2025-09-04T03:48:39.733Z [INFO]: 🔐 Login attempt: USER_NAME=yusuf
+2025-09-04T03:48:39.744Z [INFO]: 🛠️ Executing login query with USER_NAME and hidden password
+2025-09-04T03:48:39.755Z [INFO]: ✅ Login success: USER_NAME=yusuf
+2025-09-04T03:56:45.132Z [INFO]: App started on port 3001
+2025-09-04T03:56:49.466Z [ERROR]: ❌ Failed to save notification: Unknown column 'body' in 'field list'
+2025-09-04T04:00:50.815Z [INFO]: App started on port 3001
+2025-09-04T04:04:35.122Z [INFO]: App started on port 3001
+2025-09-04T04:05:24.347Z [ERROR]: ❌ Failed to save notification: Unknown column 'deskripsi' in 'field list'
+2025-09-04T04:07:27.697Z [INFO]: App started on port 3001
+2025-09-04T04:07:29.657Z [ERROR]: ❌ Failed to save notification: Data too long for column 'no_rm' at row 1
+2025-09-04T04:08:39.475Z [INFO]: App started on port 3001
+2025-09-04T04:08:44.145Z [ERROR]: ❌ Failed to save notification: Column count doesn't match value count at row 1
+2025-09-04T04:08:47.747Z [ERROR]: ❌ Failed to save notification: Column count doesn't match value count at row 1
+2025-09-04T04:09:19.913Z [INFO]: App started on port 3001
+2025-09-04T04:09:21.983Z [ERROR]: ❌ Failed to save notification: Incorrect arguments to mysqld_stmt_execute
+2025-09-04T04:19:57.084Z [ERROR]: ❌ Failed to save notification: Incorrect arguments to mysqld_stmt_execute
+2025-09-04T04:19:59.267Z [ERROR]: ❌ Failed to save notification: Incorrect arguments to mysqld_stmt_execute
+2025-09-04T04:20:04.077Z [INFO]: App started on port 3001
+2025-09-04T04:21:16.095Z [INFO]: App started on port 3001
+2025-09-04T05:54:13.903Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-04T05:54:13.903Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-04T05:54:13.922Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-04T05:54:26.380Z [INFO]: ✅ Pasien 000100 mengakses QR untuk no_rm: 000100
+2025-09-04T05:54:26.380Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ?
+    LIMIT 1 PARAMS: ["000100"]
+2025-09-04T05:54:26.427Z [INFO]: ✅ QR code berhasil dibuat untuk pasien: 000100
+2025-09-04T05:57:13.645Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-04T05:58:02.393Z [INFO]: ✅ Pasien 000100 mengakses QR untuk no_rm: 000100
+2025-09-04T05:58:02.394Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ?
+    LIMIT 1 PARAMS: ["000100"]
+2025-09-04T05:58:02.406Z [INFO]: ✅ QR code berhasil dibuat untuk pasien: 000100
+2025-09-04T05:58:41.324Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-09-04T05:58:41.324Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-09-04T05:58:41.328Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-09-04T06:35:58.433Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-04T06:36:01.310Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-04T06:36:01.561Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-04T06:36:04.324Z [INFO]: 📰 Ditemukan 6 berita pada halaman 3 (keyword: semua)
+2025-09-04T06:36:04.510Z [INFO]: 📰 Ditemukan 6 berita pada halaman 3 (keyword: semua)
+2025-09-04T06:36:29.194Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-04T06:36:29.464Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-04T06:37:22.518Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-04T06:37:22.743Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-04T06:37:24.044Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-04T06:37:24.276Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-04T06:41:00.758Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-04T06:41:17.318Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-04T06:41:29.143Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-04T06:41:42.058Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-04T06:41:52.769Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-04T06:41:58.396Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-04T06:42:03.543Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-04T06:43:11.000Z [INFO]: ✅ Pasien 000100 mengakses QR untuk no_rm: 000100
+2025-09-04T06:43:11.001Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ?
+    LIMIT 1 PARAMS: ["000100"]
+2025-09-04T06:43:11.008Z [INFO]: ✅ QR code berhasil dibuat untuk pasien: 000100
+2025-09-04T06:54:21.609Z [INFO]: App started on port 3001
+2025-09-04T06:56:27.502Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-04T06:56:27.503Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-04T06:56:27.520Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-04T06:57:15.368Z [INFO]: 📥 Menyimpan pengaduan ke database: INSERT INTO t_pengaduan (no_rm, keluhan, created_at)
+    VALUES (?, ?, NOW()) PARAMS: ["000100","asdhkjashdkjashdkjashdkjashdjahsdkjashdkkjasdhadasdhakjshdkajsdhkjashdasdkasdhkas"]
+2025-09-04T06:57:15.370Z [ERROR]: ❌ Gagal menyimpan pengaduan: Table 'rssh_billing.t_pengaduan' doesn't exist
+2025-09-04T06:58:29.231Z [INFO]: App started on port 3001
+2025-09-04T06:58:37.877Z [INFO]: 📥 Menyimpan pengaduan ke database: INSERT INTO epasien.pengaduan (no_rm, keluhan, created_at)
+    VALUES (?, ?, NOW()) PARAMS: ["000100","asdhkjashdkjashdkjashdkjashdjahsdkjashdkkjasdhadasdhakjshdkajsdhkjashdasdkasdhkas"]
+2025-09-04T06:58:37.903Z [ERROR]: ❌ Gagal menyimpan pengaduan: Field 'id' doesn't have a default value
+2025-09-04T06:59:41.613Z [INFO]: App started on port 3001
+2025-09-04T06:59:44.335Z [INFO]: 📥 Menyimpan pengaduan ke database: INSERT INTO epasien.pengaduan (id, no_rm, keluhan, created_at)
+    VALUES (?, ?, ?, NOW()) PARAMS: ["4a6ce5f8-a5a2-41a9-a097-d16c896b8cfa","000100","asdhkjashdkjashdkjashdkjashdjahsdkjashdkkjasdhadasdhakjshdkajsdhkjashdasdkasdhkas"]
+2025-09-04T06:59:44.352Z [ERROR]: ❌ Gagal menyimpan pengaduan: Data too long for column 'id' at row 1
+2025-09-04T06:59:59.176Z [INFO]: 📥 Menyimpan pengaduan ke database: INSERT INTO epasien.pengaduan (id, no_rm, keluhan, created_at)
+    VALUES (?, ?, ?, NOW()) PARAMS: ["8bdbe347-6ba4-477d-86d9-005eb02fa092","000100","asdhkjashdkjashdkjashdkjashdjahsdkjashdkkjasdhadasdhakjshdkajsdhkjashdasdkasdhkas"]
+2025-09-04T06:59:59.212Z [INFO]: ✅ Pengaduan berhasil disimpan oleh no_rm: 000100 | ID: 8bdbe347-6ba4-477d-86d9-005eb02fa092
+2025-09-04T07:02:01.105Z [INFO]: App started on port 3001
+2025-09-04T07:02:03.570Z [INFO]: 📥 Menyimpan pengaduan ke database: INSERT INTO epasien.pengaduan (id, no_rm, keluhan, created_at)
+    VALUES (?, ?, ?, NOW()) PARAMS: ["1f6b3e0d-3877-4376-bfc8-a9196f61d28e","000100","asdhkjashdkjashdkjashdkjashdjahsdkjashdkkjasdhadasdhakjshdkajsdhkjashdasdkasdhkas"]
+2025-09-04T07:02:03.605Z [INFO]: ✅ Pengaduan berhasil disimpan oleh no_rm: 000100 | ID: 1f6b3e0d-3877-4376-bfc8-a9196f61d28e
+2025-09-04T07:06:02.878Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-09-04T07:06:02.878Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-09-04T07:06:02.886Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-09-04T07:06:10.853Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-04T07:06:15.712Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-04T07:08:06.804Z [INFO]: 🔐 Login attempt: USER_NAME=yusuf
+2025-09-04T07:08:06.807Z [INFO]: 🛠️ Executing login query with USER_NAME and hidden password
+2025-09-04T07:08:06.814Z [INFO]: ✅ Login success: USER_NAME=yusuf
+2025-09-04T07:08:30.882Z [INFO]: 📝 Menambahkan berita baru
+2025-09-04T07:08:30.926Z [INFO]: ✅ Berita berhasil ditambahkan dengan UUID: 36a236fc-d9e9-4964-91fb-c3ead98147bc
+2025-09-04T07:08:38.151Z [INFO]: 📝 Menambahkan berita baru
+2025-09-04T07:08:38.167Z [INFO]: ✅ Berita berhasil ditambahkan dengan UUID: 81556428-1f73-4617-a2b0-d69d1e42e073
+2025-09-04T07:08:39.536Z [INFO]: 📝 Menambahkan berita baru
+2025-09-04T07:08:39.559Z [INFO]: ✅ Berita berhasil ditambahkan dengan UUID: 0391e406-d2b1-4427-aea2-9f1128345582
+2025-09-04T07:08:45.889Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-04T07:08:46.102Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-04T07:08:46.958Z [INFO]: 📰 Ditemukan 9 berita pada halaman 3 (keyword: semua)
+2025-09-04T07:08:47.167Z [INFO]: 📰 Ditemukan 9 berita pada halaman 3 (keyword: semua)
+2025-09-04T07:08:51.003Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-04T07:08:51.198Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-04T07:08:51.891Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-04T07:08:52.109Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-04T07:08:59.170Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-04T07:09:01.733Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-04T07:09:25.254Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-04T07:19:33.221Z [INFO]: App started on port 3001
+2025-09-04T07:20:34.010Z [INFO]: 🗑️ Menghapus berita dengan ID: 5
+2025-09-04T07:20:34.070Z [INFO]: ✅ Berita dengan ID 5 berhasil dihapus
+2025-09-04T07:21:05.142Z [INFO]: 🗑️ Menghapus berita dengan ID: 6
+2025-09-04T07:21:05.169Z [INFO]: ✅ Berita dengan ID 6 berhasil dihapus
+2025-09-04T07:21:33.272Z [INFO]: App started on port 3001
+2025-09-04T07:21:34.311Z [INFO]: 🗑️ Menghapus berita dengan ID: 7
+2025-09-04T07:21:34.361Z [INFO]: ✅ Berita dengan ID 7 berhasil dihapus
+2025-09-04T07:21:41.508Z [INFO]: 🗑️ Menghapus berita dengan ID: 8
+2025-09-04T07:21:41.536Z [INFO]: ✅ Berita dengan ID 8 berhasil dihapus
+2025-09-04T07:22:07.316Z [INFO]: 🗑️ Menghapus berita dengan ID: 9
+2025-09-04T07:22:07.345Z [INFO]: ✅ Berita dengan ID 9 berhasil dihapus
+2025-09-04T07:23:05.747Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-04T07:23:11.246Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-04T07:31:29.491Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-04T07:31:32.214Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-09-04T07:31:32.215Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-09-04T07:31:32.219Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-09-04T07:35:22.609Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-04T07:35:54.111Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-04T07:38:02.137Z [INFO]: App started on port 3001
+2025-09-04T07:39:17.936Z [INFO]: App start
+2025-09-04T07:40:14.680Z [INFO]: App start
+2025-09-04T07:40:25.187Z [INFO]: ✅ Pasien 000100 mengakses QR untuk no_rm: 000100
+2025-09-04T07:40:25.188Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ?
+    LIMIT 1 PARAMS: ["000100"]
+2025-09-04T07:40:25.266Z [INFO]: ✅ QR code berhasil dibuat untuk pasien: 000100
+2025-09-04T07:42:00.405Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-04T07:42:08.257Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-04T07:43:19.434Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-04T07:49:48.675Z [INFO]: ✅ Pasien 000100 mengakses QR untuk no_rm: 000100
+2025-09-04T07:49:48.675Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ?
+    LIMIT 1 PARAMS: ["000100"]
+2025-09-04T07:49:48.692Z [INFO]: ✅ QR code berhasil dibuat untuk pasien: 000100
+2025-09-04T07:49:58.709Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-09-04T07:49:58.710Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-09-04T07:49:58.713Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-09-04T07:50:58.142Z [INFO]: ✅ Pasien 000100 mengakses QR untuk no_rm: 000100
+2025-09-04T07:50:58.142Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ?
+    LIMIT 1 PARAMS: ["000100"]
+2025-09-04T07:50:58.150Z [INFO]: ✅ QR code berhasil dibuat untuk pasien: 000100
+2025-09-08T01:22:31.885Z [INFO]: App start
+2025-09-08T01:22:56.289Z [INFO]: 🔐 Login attempt: USER_NAME=yusuf
+2025-09-08T01:22:56.303Z [INFO]: 🛠️ Executing login query with USER_NAME and hidden password
+2025-09-08T01:22:56.312Z [INFO]: ✅ Login success: USER_NAME=yusuf
+2025-09-08T01:23:18.302Z [INFO]: 📝 Menambahkan berita baru
+2025-09-08T01:23:18.331Z [INFO]: ✅ Berita berhasil ditambahkan dengan UUID: 1a962609-a822-4722-9632-68b491ef5c47
+2025-09-08T01:24:07.156Z [INFO]: ✏️ Memperbarui berita dengan id: 1a962609-a822-4722-9632-68b491ef5c47
+2025-09-08T01:24:07.182Z [INFO]: ✅ Berita dengan id 1a962609-a822-4722-9632-68b491ef5c47 berhasil diperbarui
+2025-09-08T01:24:40.945Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-08T01:24:40.946Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-08T01:24:40.949Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-08T01:24:56.208Z [INFO]: 📄 Berita dengan id 1a962609-a822-4722-9632-68b491ef5c47 berhasil diambil
+2025-09-08T01:25:06.412Z [ERROR]: ❌ Gagal mencari berita: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'epasien.FROM berita
+      WHERE 1=1
+        AND (
+          judul LIKE ? OR
+    ' at line 1
+2025-09-08T01:25:13.526Z [ERROR]: ❌ Gagal mencari berita: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'epasien.FROM berita
+      WHERE 1=1
+        AND (
+          judul LIKE ? OR
+    ' at line 1
+2025-09-08T01:25:14.814Z [ERROR]: ❌ Gagal mencari berita: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'epasien.FROM berita
+      WHERE 1=1
+        AND (
+          judul LIKE ? OR
+    ' at line 1
+2025-09-08T01:25:20.157Z [ERROR]: ❌ Gagal mencari berita: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'epasien.FROM berita
+      WHERE 1=1
+      ORDER BY created_at DESC
+      LIMIT ?' at line 1
+2025-09-08T01:29:24.956Z [INFO]: App start
+2025-09-08T01:29:30.443Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-08T01:29:34.554Z [INFO]: 📰 Ditemukan 9 berita pada halaman 1 (keyword: aaa)
+2025-09-08T01:29:41.888Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-08T01:29:51.801Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: x)
+2025-09-08T01:29:55.648Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-08T02:45:22.795Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-08T02:46:39.193Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-08T05:06:47.725Z [WARN]: 🚫 User undefined mencoba membuat pengaduan untuk no_rm lain: 000100
+2025-09-08T05:06:59.156Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-08T05:06:59.156Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-08T05:06:59.162Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-08T05:07:10.113Z [INFO]: 📥 Menyimpan pengaduan ke database: INSERT INTO epasien.pengaduan (id, no_rm, keluhan, created_at)
+    VALUES (?, ?, ?, NOW()) PARAMS: ["2e79e601-89c8-4085-8840-cb9d80f0d0b8","000100","asdhkjashdkjashdkjashdkjashdjahsdkjashdkkjasdhadasdhakjshdkajsdhkjashdasdkasdhkas"]
+2025-09-08T05:07:10.140Z [INFO]: ✅ Pengaduan berhasil disimpan oleh no_rm: 000100 | ID: 2e79e601-89c8-4085-8840-cb9d80f0d0b8
+2025-09-08T05:15:09.217Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-08T05:15:09.218Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-08T05:15:09.222Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-08T05:15:13.968Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-08T06:56:50.154Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-08T06:56:50.154Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-08T06:56:50.157Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-08T07:13:25.271Z [INFO]: 📥 Menyimpan pengaduan ke database: INSERT INTO epasien.pengaduan (id, no_rm, keluhan, created_at)
+    VALUES (?, ?, ?, NOW()) PARAMS: ["d058a0c7-3498-44e8-a851-3c35b62f8d2e","000100","asdhkjashdkjashdkjashdkjashdjahsdkjashdkkjasdhadasdhakjshdkajsdhkjashdasdkasdhkas"]
+2025-09-08T07:13:25.297Z [INFO]: ✅ Pengaduan berhasil disimpan oleh no_rm: 000100 | ID: d058a0c7-3498-44e8-a851-3c35b62f8d2e
+2025-09-08T07:40:25.688Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-08T07:40:25.688Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-08T07:40:25.692Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-08T07:47:24.780Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-08T07:47:24.780Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-08T07:47:24.784Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-08T07:50:05.819Z [INFO]: 📥 Menyimpan pengaduan ke database: INSERT INTO epasien.pengaduan (id, no_rm, keluhan, created_at)
+    VALUES (?, ?, ?, NOW()) PARAMS: ["6c1092c4-e5b1-418d-a83f-cb28c3f3e39a","000100","asdhkjashdkjashdkjashdkjashdjahsdkjashdkkjasdhadasdhakjshdkajsdhkjashdasdkasdhkas"]
+2025-09-08T07:50:05.844Z [INFO]: ✅ Pengaduan berhasil disimpan oleh no_rm: 000100 | ID: 6c1092c4-e5b1-418d-a83f-cb28c3f3e39a
+2025-09-08T07:59:45.845Z [INFO]: 📥 Menyimpan pengaduan ke database: INSERT INTO epasien.pengaduan (id, no_rm, keluhan, created_at)
+    VALUES (?, ?, ?, NOW()) PARAMS: ["a9938c2f-c44a-4ffa-9e0c-cf14fe0f1803","000100","11111111"]
+2025-09-08T07:59:45.868Z [INFO]: ✅ Pengaduan berhasil disimpan oleh no_rm: 000100 | ID: a9938c2f-c44a-4ffa-9e0c-cf14fe0f1803
+2025-09-08T08:00:04.624Z [INFO]: 📥 Menyimpan pengaduan ke database: INSERT INTO epasien.pengaduan (id, no_rm, keluhan, created_at)
+    VALUES (?, ?, ?, NOW()) PARAMS: ["86b646a7-b9ba-433f-a85c-b140e90fdc5f","000100","222"]
+2025-09-08T08:00:04.652Z [INFO]: ✅ Pengaduan berhasil disimpan oleh no_rm: 000100 | ID: 86b646a7-b9ba-433f-a85c-b140e90fdc5f
+2025-09-08T08:08:59.630Z [INFO]: ✅ Pasien 000100 mengakses QR untuk no_rm: 000100
+2025-09-08T08:08:59.631Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ?
+    LIMIT 1 PARAMS: ["000100"]
+2025-09-08T08:08:59.727Z [INFO]: ✅ QR code berhasil dibuat untuk pasien: 000100
+2025-09-08T08:09:17.038Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-08T08:10:04.694Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-08T08:10:04.977Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-08T08:10:44.675Z [INFO]: ✅ Pasien 000100 mengakses QR untuk no_rm: 000100
+2025-09-08T08:10:44.676Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ?
+    LIMIT 1 PARAMS: ["000100"]
+2025-09-08T08:10:44.688Z [INFO]: ✅ QR code berhasil dibuat untuk pasien: 000100
+2025-09-08T08:10:48.629Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-09-08T08:10:48.629Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-09-08T08:10:48.634Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-09-08T08:11:50.501Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-08T08:11:59.069Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-08T08:11:59.365Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-08T08:12:02.790Z [INFO]: 📰 Ditemukan 5 berita pada halaman 3 (keyword: semua)
+2025-09-08T08:12:03.020Z [INFO]: 📰 Ditemukan 5 berita pada halaman 3 (keyword: semua)
+2025-09-08T08:12:08.480Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-08T08:12:08.880Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-08T08:16:07.296Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-08T08:16:14.906Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-09T00:40:32.928Z [INFO]: 📥 Menyimpan pengaduan ke database: INSERT INTO epasien.pengaduan (id, no_rm, keluhan, created_at)
+    VALUES (?, ?, ?, NOW()) PARAMS: ["2fe70419-79b1-4e9f-8bfd-1e0dca61ae80","000100","asdhkjashdkjashdkjashdkjashdjahsdkjashdkkjasdhadasdhakjshdkajsdhkjashdasdkasdhkas"]
+2025-09-09T00:40:32.960Z [INFO]: ✅ Pengaduan berhasil disimpan oleh no_rm: 000100 | ID: 2fe70419-79b1-4e9f-8bfd-1e0dca61ae80
+2025-09-09T00:40:37.467Z [INFO]: 📥 Menyimpan pengaduan ke database: INSERT INTO epasien.pengaduan (id, no_rm, keluhan, created_at)
+    VALUES (?, ?, ?, NOW()) PARAMS: ["042c8a3a-5a46-418e-8643-382702a47e37","000100","asdhkjashdkjashdkjashdkjashdjahsdkjashdkkjasdhadasdhakjshdkajsdhkjashdasdkasdhkas"]
+2025-09-09T00:40:37.502Z [INFO]: ✅ Pengaduan berhasil disimpan oleh no_rm: 000100 | ID: 042c8a3a-5a46-418e-8643-382702a47e37
+2025-09-09T00:40:54.790Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-09-09T00:40:54.790Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-09-09T00:40:54.864Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-09-09T02:05:28.846Z [INFO]: App start
+2025-09-09T02:09:19.990Z [INFO]: 🔐 Login attempt: USER_NAME=yusuf
+2025-09-09T02:09:20.001Z [INFO]: 🛠️ Executing login query with USER_NAME and hidden password
+2025-09-09T02:09:20.059Z [INFO]: ✅ Login success: USER_NAME=yusuf
+2025-09-09T02:20:18.158Z [INFO]: App start
+2025-09-09T02:21:33.737Z [INFO]: App start
+2025-09-09T02:25:27.572Z [INFO]: App start
+2025-09-09T02:25:47.366Z [INFO]: App start
+2025-09-09T02:26:29.489Z [INFO]: App start
+2025-09-09T02:34:50.173Z [INFO]: App start
+2025-09-09T02:37:23.168Z [INFO]: App start
+2025-09-09T02:39:24.579Z [INFO]: App start
+2025-09-09T02:39:26.857Z [INFO]: 📝 Menambahkan info layanan baru
+2025-09-09T02:39:26.910Z [ERROR]: ❌ Gagal menambahkan gambar info layanan: Table 'epasien.info_layanan_gambar' doesn't exist
+2025-09-09T02:39:26.911Z [ERROR]: ❌ Gagal menambahkan info layanan: Gagal menambahkan gambar info layanan
+2025-09-09T02:40:28.375Z [INFO]: App start
+2025-09-09T02:40:33.802Z [INFO]: 📝 Menambahkan info layanan baru
+2025-09-09T02:40:33.852Z [ERROR]: ❌ Gagal menambahkan gambar info layanan: Table 'epasien.info_layanan_gambar' doesn't exist
+2025-09-09T02:40:33.853Z [ERROR]: ❌ Gagal menambahkan info layanan: Gagal menambahkan gambar info layanan
+2025-09-09T02:42:29.561Z [INFO]: App start
+2025-09-09T02:42:32.795Z [INFO]: 📝 Menambahkan info layanan baru
+2025-09-09T02:42:32.860Z [INFO]: 📸 Menambahkan 1 gambar untuk info_layanan_id: 88eabcdc-f65f-49df-8d7a-691facd093f3
+2025-09-09T02:43:02.342Z [INFO]: 📝 Menambahkan info layanan baru
+2025-09-09T02:43:02.402Z [INFO]: 📸 Menambahkan 4 gambar untuk info_layanan_id: 060f7a36-36e0-4e33-9af5-c8bf754f83f2
+2025-09-09T02:52:40.752Z [INFO]: App start
+2025-09-09T02:52:43.419Z [INFO]: 📝 Menambahkan info layanan baru
+2025-09-09T02:52:43.484Z [INFO]: 📸 Menambahkan 4 gambar untuk info_layanan_id: fc30c87a-804e-4e57-9c2d-c0ad55a573bf
+2025-09-09T02:54:49.147Z [INFO]: App start
+2025-09-09T02:54:50.960Z [INFO]: 📝 Menambahkan info layanan baru
+2025-09-09T02:54:51.065Z [INFO]: 📸 Menambahkan 4 gambar untuk info_layanan_id: 29669a8f-eb1a-4b0c-a147-fc529759bfd2
+2025-09-09T02:54:55.207Z [INFO]: 📝 Menambahkan info layanan baru
+2025-09-09T02:54:55.244Z [INFO]: 📸 Menambahkan 4 gambar untuk info_layanan_id: ff8401c2-4b7b-4d5c-9b82-f502e33fb74e
+2025-09-09T02:55:50.292Z [INFO]: App start
+2025-09-09T02:55:52.118Z [INFO]: 📝 Menambahkan info layanan baru
+2025-09-09T02:55:52.213Z [INFO]: 📸 Menambahkan 4 gambar untuk info_layanan_id: a1a5f957-06be-4ed0-9556-3831e8c52c58
+2025-09-09T03:05:13.909Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-09T03:05:13.910Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-09T03:05:13.945Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-09T03:07:15.713Z [INFO]: App start
+2025-09-09T03:07:33.429Z [INFO]: App start
+2025-09-09T03:08:01.070Z [INFO]: App start
+2025-09-09T03:10:11.165Z [ERROR]: ❌ Gagal mencari info layanan: Data info layanan tidak ditemukan
+2025-09-09T03:10:31.582Z [ERROR]: ❌ Gagal mencari info layanan: Data info layanan tidak ditemukan
+2025-09-09T03:17:31.344Z [INFO]: App start
+2025-09-09T03:17:36.773Z [ERROR]: ❌ Gagal mencari info layanan: Data info layanan dengan keyword "x" tidak ditemukan
+2025-09-09T03:18:34.170Z [INFO]: App start
+2025-09-09T03:18:36.620Z [ERROR]: ❌ Gagal mencari info layanan: Kata kunci yang ada cari tidak ditemukan
+2025-09-09T03:50:04.935Z [INFO]: 🔐 Login attempt: USER_NAME=yusuf
+2025-09-09T03:50:04.938Z [INFO]: 🛠️ Executing login query with USER_NAME and hidden password
+2025-09-09T03:50:04.945Z [INFO]: ✅ Login success: USER_NAME=yusuf
+2025-09-09T03:50:18.323Z [INFO]: ✅ Info layanan dan gambar terkait berhasil dihapus
+2025-09-09T03:51:00.347Z [ERROR]: ❌ Gagal mencari info layanan: Kata kunci yang ada cari tidak ditemukan
+2025-09-09T04:16:47.246Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-09T04:16:47.246Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-09T04:16:47.256Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-09T04:17:06.750Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-09T04:17:09.966Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-09T04:17:10.202Z [INFO]: 📰 Ditemukan 10 berita pada halaman 2 (keyword: semua)
+2025-09-09T04:18:00.595Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-09T04:18:04.148Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-09T04:18:14.995Z [INFO]: ✅ Pasien 000100 mengakses QR untuk no_rm: 000100
+2025-09-09T04:18:14.995Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ?
+    LIMIT 1 PARAMS: ["000100"]
+2025-09-09T04:18:15.054Z [INFO]: ✅ QR code berhasil dibuat untuk pasien: 000100
+2025-09-09T04:18:41.417Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-09T04:19:05.447Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-09T04:19:05.670Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: x)
+2025-09-09T04:19:05.782Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-09T04:19:06.047Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-09T04:19:12.778Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-09T04:19:12.930Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-09T04:19:13.079Z [ERROR]: ❌ Gagal mencari berita: Kata kunci yang Anda cari tidak ditemukan
+2025-09-09T04:19:13.215Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: x)
+2025-09-09T04:19:15.463Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-09T04:19:23.460Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-09T04:48:57.103Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-09T04:49:17.975Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-09-09T04:49:17.976Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-09-09T04:49:17.978Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-09-09T04:49:23.398Z [INFO]: ✅ Pasien 000100 mengakses QR untuk no_rm: 000100
+2025-09-09T04:49:23.399Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ?
+    LIMIT 1 PARAMS: ["000100"]
+2025-09-09T04:49:23.414Z [INFO]: ✅ QR code berhasil dibuat untuk pasien: 000100
+2025-09-09T04:49:34.864Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T01:51:17.804Z [INFO]: App start
+2025-09-10T01:51:29.239Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-10T01:51:29.240Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-10T01:51:29.274Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-10T02:26:47.547Z [INFO]: ✅ Pasien 000100 mengakses QR untuk no_rm: 000100
+2025-09-10T02:26:47.550Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ?
+    LIMIT 1 PARAMS: ["000100"]
+2025-09-10T02:26:47.641Z [INFO]: ✅ QR code berhasil dibuat untuk pasien: 000100
+2025-09-10T02:58:21.410Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-10T02:58:21.410Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-10T02:58:21.416Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-10T03:07:57.644Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T03:08:06.864Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-09-10T03:08:06.865Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-09-10T03:08:06.871Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-09-10T04:25:55.060Z [INFO]: App start
+2025-09-10T04:27:02.961Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-10T04:27:02.961Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-10T04:27:03.000Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-10T04:34:06.365Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T04:37:54.802Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-09-10T04:37:54.802Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-09-10T04:37:54.809Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-09-10T04:38:03.123Z [INFO]: ✅ Pasien 000100 mengakses QR untuk no_rm: 000100
+2025-09-10T04:38:03.124Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ?
+    LIMIT 1 PARAMS: ["000100"]
+2025-09-10T04:38:03.190Z [INFO]: ✅ QR code berhasil dibuat untuk pasien: 000100
+2025-09-10T04:38:11.199Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T04:38:14.013Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T04:52:03.337Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-10T04:52:03.338Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-10T04:52:03.343Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-10T04:52:25.370Z [INFO]: ✅ Pasien 000100 mengakses QR untuk no_rm: 000100
+2025-09-10T04:52:25.371Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ?
+    LIMIT 1 PARAMS: ["000100"]
+2025-09-10T04:52:25.386Z [INFO]: ✅ QR code berhasil dibuat untuk pasien: 000100
+2025-09-10T05:07:21.266Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-10T05:07:21.267Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-10T05:07:21.271Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-10T05:12:19.943Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-10T05:12:19.944Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-10T05:12:19.948Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-10T05:15:48.611Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-10T05:15:48.611Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-10T05:15:48.615Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-10T05:32:37.355Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-10T05:32:37.355Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-10T05:32:37.359Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-10T05:32:48.241Z [INFO]: ✅ Pasien 000100 mengakses QR untuk no_rm: 000100
+2025-09-10T05:32:48.242Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ?
+    LIMIT 1 PARAMS: ["000100"]
+2025-09-10T05:32:48.254Z [INFO]: ✅ QR code berhasil dibuat untuk pasien: 000100
+2025-09-10T07:02:20.200Z [INFO]: App start
+2025-09-10T07:03:10.227Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-10T07:03:10.227Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-10T07:03:10.272Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-10T07:04:38.319Z [INFO]: ✅ Pasien 000100 mengakses QR untuk no_rm: 000100
+2025-09-10T07:04:38.321Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ?
+    LIMIT 1 PARAMS: ["000100"]
+2025-09-10T07:04:38.376Z [INFO]: ✅ QR code berhasil dibuat untuk pasien: 000100
+2025-09-10T07:16:18.515Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:16:38.818Z [INFO]: ✅ Pasien 000100 mengakses data kartu pasien: 000100
+2025-09-10T07:16:38.819Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ? 
+    LIMIT 1 dengan parameter: ["000100"]
+2025-09-10T07:16:38.824Z [INFO]: ✅ Berhasil mendapatkan data pasien: 000100
+2025-09-10T07:17:50.250Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:19:37.208Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-10T07:19:37.209Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-10T07:19:37.212Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-10T07:19:57.836Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:25:37.789Z [INFO]: App start
+2025-09-10T07:25:44.885Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:25:46.554Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:26:33.838Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:28:50.392Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:28:50.401Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:28:54.781Z [INFO]: ✅ Pasien 000100 mengakses QR untuk no_rm: 000100
+2025-09-10T07:28:54.782Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ?
+    LIMIT 1 PARAMS: ["000100"]
+2025-09-10T07:28:54.842Z [INFO]: ✅ QR code berhasil dibuat untuk pasien: 000100
+2025-09-10T07:29:28.674Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:29:28.693Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:30:06.141Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:30:06.178Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:30:12.720Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:32:17.841Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:32:17.845Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:32:51.735Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:33:54.882Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:33:54.883Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:36:14.709Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:36:14.723Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:42:16.212Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:42:16.215Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:43:07.542Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:43:07.562Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:44:57.142Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-10T07:44:57.142Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-10T07:44:57.148Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-10T07:44:58.333Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:46:01.325Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:46:04.464Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:46:58.810Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:48:41.152Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:48:44.661Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:48:45.945Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:48:56.299Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:50:41.773Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:52:41.528Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:54:49.331Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T07:56:43.366Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T08:03:50.670Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T08:04:09.921Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T08:09:54.559Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T08:10:10.616Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T08:10:14.463Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-10T08:11:19.968Z [INFO]: ✅ Pasien 000100 mengakses QR untuk no_rm: 000100
+2025-09-10T08:11:19.968Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ?
+    LIMIT 1 PARAMS: ["000100"]
+2025-09-10T08:11:19.990Z [INFO]: ✅ QR code berhasil dibuat untuk pasien: 000100
+2025-09-10T08:16:34.598Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-11T00:41:06.029Z [INFO]: App start
+2025-09-11T00:45:53.266Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-11T00:45:53.267Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-11T00:45:53.290Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-11T00:45:53.789Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-11T00:46:09.627Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-11T00:47:34.150Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-11T01:59:26.548Z [INFO]: ✅ Pasien 000100 mengakses QR untuk no_rm: 000100
+2025-09-11T01:59:26.549Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ?
+    LIMIT 1 PARAMS: ["000100"]
+2025-09-11T01:59:26.602Z [INFO]: ✅ QR code berhasil dibuat untuk pasien: 000100
+2025-09-11T02:01:24.799Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-11T02:01:24.799Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-11T02:01:24.803Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-11T02:01:25.207Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-11T02:01:49.854Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-11T02:01:49.854Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-11T02:01:49.857Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-11T02:01:50.157Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-11T02:04:45.951Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-11T02:47:59.581Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-11T02:47:59.581Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-11T02:47:59.585Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-11T02:48:00.104Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-11T02:53:10.708Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-11T02:53:10.709Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-11T02:53:10.712Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-11T02:53:11.124Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-11T02:56:33.848Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-11T02:56:33.848Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-11T02:56:33.853Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-11T02:56:34.330Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-11T03:01:26.503Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-11T03:01:26.504Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-11T03:01:26.507Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-11T03:01:27.053Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-11T03:04:41.131Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-11T03:04:41.131Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-11T03:04:41.134Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-11T03:04:41.475Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-11T03:46:29.137Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-11T03:46:29.138Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-11T03:46:29.145Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-11T03:46:29.758Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-11T03:50:28.809Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-11T03:50:28.810Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-11T03:50:28.813Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-11T03:50:29.210Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-11T04:24:58.858Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-11T04:24:58.858Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-11T04:24:58.863Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-11T04:24:59.447Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-11T04:27:23.346Z [ERROR]: ❌ Gagal mencari info layanan: Kata kunci yang ada cari tidak ditemukan
+2025-09-11T04:27:23.588Z [ERROR]: ❌ Gagal mencari info layanan: Kata kunci yang ada cari tidak ditemukan
+2025-09-11T04:27:24.220Z [ERROR]: ❌ Gagal mencari info layanan: Kata kunci yang ada cari tidak ditemukan
+2025-09-11T04:27:24.292Z [ERROR]: ❌ Gagal mencari info layanan: Kata kunci yang ada cari tidak ditemukan
+2025-09-11T04:27:24.363Z [ERROR]: ❌ Gagal mencari info layanan: Kata kunci yang ada cari tidak ditemukan
+2025-09-11T04:27:26.167Z [ERROR]: ❌ Gagal mencari info layanan: Kata kunci yang ada cari tidak ditemukan
+2025-09-11T04:27:26.211Z [ERROR]: ❌ Gagal mencari info layanan: Kata kunci yang ada cari tidak ditemukan
+2025-09-11T04:27:26.347Z [ERROR]: ❌ Gagal mencari info layanan: Kata kunci yang ada cari tidak ditemukan
+2025-09-11T04:27:26.774Z [ERROR]: ❌ Gagal mencari info layanan: Kata kunci yang ada cari tidak ditemukan
+2025-09-11T04:27:27.472Z [ERROR]: ❌ Gagal mencari info layanan: Kata kunci yang ada cari tidak ditemukan
+2025-09-11T04:27:29.443Z [ERROR]: ❌ Gagal mencari info layanan: Kata kunci yang ada cari tidak ditemukan
+2025-09-11T04:27:29.447Z [ERROR]: ❌ Gagal mencari info layanan: Kata kunci yang ada cari tidak ditemukan
+2025-09-11T04:27:29.474Z [ERROR]: ❌ Gagal mencari info layanan: Kata kunci yang ada cari tidak ditemukan
+2025-09-11T04:27:29.594Z [ERROR]: ❌ Gagal mencari info layanan: Kata kunci yang ada cari tidak ditemukan
+2025-09-11T04:27:30.674Z [ERROR]: ❌ Gagal mencari info layanan: Kata kunci yang ada cari tidak ditemukan
+2025-09-11T04:27:30.698Z [ERROR]: ❌ Gagal mencari info layanan: Kata kunci yang ada cari tidak ditemukan
+2025-09-11T04:27:30.831Z [ERROR]: ❌ Gagal mencari info layanan: Kata kunci yang ada cari tidak ditemukan
+2025-09-11T04:27:30.868Z [ERROR]: ❌ Gagal mencari info layanan: Kata kunci yang ada cari tidak ditemukan
+2025-09-11T04:27:31.001Z [ERROR]: ❌ Gagal mencari info layanan: Kata kunci yang ada cari tidak ditemukan
+2025-09-11T04:49:22.770Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-11T04:49:22.770Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-11T04:49:22.773Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-11T04:49:23.153Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-11T04:52:16.954Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-11T04:53:27.887Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-11T05:22:16.239Z [INFO]: 🔐 Login attempt: no_rm=000100
+2025-09-11T05:22:16.239Z [INFO]: 🛠️  Executing query: SELECT no_rm, no_ktp, nama FROM b_ms_pasien WHERE no_rm = '000100' LIMIT 1
+2025-09-11T05:22:16.242Z [INFO]: ✅ Login success: no_rm=000100, nama=SUWARTININGSIH.NY
+2025-09-11T05:22:16.756Z [INFO]: 📰 Ditemukan 10 berita pada halaman 1 (keyword: semua)
+2025-09-11T05:23:02.859Z [INFO]: ✅ Pasien 000100 mengakses QR untuk no_rm: 000100
+2025-09-11T05:23:02.859Z [INFO]: Executing query: SELECT no_rm, nama, sex, tgl_lahir, alamat
+    FROM b_ms_pasien 
+    WHERE no_rm = ?
+    LIMIT 1 PARAMS: ["000100"]
+2025-09-11T05:23:02.875Z [INFO]: ✅ QR code berhasil dibuat untuk pasien: 000100
